@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Stuttering Society — News</title>
+<script src="./runtime/react.js"></script>
+<script src="./runtime/react-dom.js"></script>
+<script src="./runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#BF4B0D}a:hover{color:#8F380A}
+.ss-link:hover{text-decoration:underline}
+.ss-btn{transition:transform .2s ease}
+.ss-btn:hover{transform:translateY(-1px)}
+.ss-card{transition:transform .2s ease}
+.ss-card:hover{transform:translateY(-3px)}
+@media (max-width: 720px){.ss-nav-links{display:none !important}}
+</style>
+</helmet>
+<div style="font-family: 'Barlow', 'DIN Next', 'Helvetica Neue', sans-serif; color: #1D1D1F; background: #FFFFFF; width: 100%; -webkit-font-smoothing: antialiased">
+
+<header style="border-bottom: 1px solid #E8E8ED; background: #FFFFFF">
+<nav aria-label="Main" style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<a href="index.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #1D1D1F">
+<img src="./assets/14c2399e06f89e138400d6b563feaf4e.png" alt="" style="width: 38px; height: auto; display: block">
+<span style="font-weight: 600; font-size: 17px; letter-spacing: -.01em">Stuttering Society</span>
+</a>
+<div class="ss-nav-links" style="display: flex; align-items: center; gap: 22px; font-size: 15px">
+<a href="about.html" style="color: #4A4A4F; text-decoration: none">About</a>
+<a href="what-we-do.html" style="color: #4A4A4F; text-decoration: none">What we do</a>
+<a href="events.html" style="color: #4A4A4F; text-decoration: none">Events</a>
+<a href="stories.html" style="color: #4A4A4F; text-decoration: none">Stories</a>
+<a href="learn.html" style="color: #4A4A4F; text-decoration: none">Learn</a>
+<a href="find-help.html" style="color: #4A4A4F; text-decoration: none">Find help</a>
+<a href="organisations.html" style="color: #4A4A4F; text-decoration: none">For organisations</a>
+<a href="get-involved.html" style="color: #4A4A4F; text-decoration: none">Get involved</a>
+</div>
+<div style="display: flex; align-items: center; gap: 18px; font-size: 14px">
+<a class="ss-btn" href="get-involved.html" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; box-sizing: border-box; padding: 0 18px; border-radius: 999px; border: 1.5px solid #EC6419; color: #1D1D1F; text-decoration: none; font-weight: 600; font-size: 15px">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#EC6419" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"></path></svg>
+Support us</a>
+<div role="group" aria-label="Language" style="display: flex; gap: 10px">
+<a href="#" aria-current="true" style="color: #1D1D1F; text-decoration: none; font-weight: 600">EN</a>
+<a href="news-fr.html" style="color: #6E6E73; text-decoration: none">FR</a>
+<a href="news-pt.html" style="color: #6E6E73; text-decoration: none">PT</a>
+</div>
+</div>
+</nav>
+</header>
+
+<section aria-labelledby="nw-h" style="background: #17120E; color: #FFFFFF; padding: 110px 24px 100px">
+<div style="max-width: 1000px; margin: 0 auto; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 22px">
+<h1 id="nw-h" style="margin: 0; font-size: clamp(52px, 8vw, 104px); line-height: .98; font-weight: 700; letter-spacing: -.04em">Latest <span style="color: #EC6419">news.</span></h1>
+<p style="margin: 0; font-size: clamp(20px, 2.2vw, 26px); line-height: 1.4; color: rgba(255,255,255,.85); max-width: 680px">Updates, talks, interviews and stories from Stuttering Society.</p>
+</div>
+</section>
+
+<section aria-label="All news" style="padding: 100px 24px 140px; background: #F5F5F7">
+<div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px">
+<sc-for list="{{news}}" as="n" hint-placeholder-count="6">
+<a class="ss-card" href="{{n.href}}" style="background: #FFFFFF; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column; text-decoration: none; color: #1D1D1F">
+<div style="aspect-ratio: 16 / 9; background: {{n.tone}}; position: relative; overflow: hidden"><sc-if value="{{n.img}}" hint-placeholder-val="{{ false }}"><img src="{{n.img}}" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 20%"></sc-if></div>
+<div style="padding: 26px 28px 30px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap"><span style="font-size: 12px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; padding: 5px 10px; border-radius: 999px; background: #EC6419; color: #FFFFFF">{{n.tag}}</span><span style="font-size: 14px; color: #6E6E73">{{n.date}}</span></div>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700; letter-spacing: -.01em">{{n.title}}</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #4A4A4F">{{n.text}}</p>
+</div>
+</a>
+</sc-for>
+</div>
+</section>
+
+<footer style="background: #F5F5F7; padding: 64px 24px 40px; font-size: 14px; color: #4A4A4F">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 600; color: #1D1D1F">About</p>
+<a href="about.html" style="color: #4A4A4F; text-decoration: none">Our story</a>
+<a href="about.html" style="color: #4A4A4F; text-decoration: none">Team</a>
+<a href="what-we-do.html" style="color: #4A4A4F; text-decoration: none">What we do</a>
+<a href="about.html" style="color: #4A4A4F; text-decoration: none">Our contribution to SDG 10</a>
+<a href="about.html" style="color: #4A4A4F; text-decoration: none">Partners</a>
+<a href="news.html" style="color: #4A4A4F; text-decoration: none">News</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 600; color: #1D1D1F">Get involved</p>
+<a href="get-involved.html" style="color: #4A4A4F; text-decoration: none">Become a member</a>
+<a href="get-involved.html" style="color: #4A4A4F; text-decoration: none">Volunteer</a>
+<a href="get-involved.html" style="color: #4A4A4F; text-decoration: none">Donate</a>
+<a href="events.html" style="color: #4A4A4F; text-decoration: none">Events</a>
+<a href="stories.html" style="color: #4A4A4F; text-decoration: none">Share your story</a>
+<a href="organisations.html" style="color: #4A4A4F; text-decoration: none">Talks &amp; training</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 600; color: #1D1D1F">Follow us</p>
+<a href="https://www.instagram.com/StutteringSociety" style="color: #4A4A4F; text-decoration: none">Instagram</a>
+<a href="https://www.facebook.com/StutteringSociety" style="color: #4A4A4F; text-decoration: none">Facebook</a>
+<a href="https://www.youtube.com/channel/UCS9cY3d4j2V-m_ojHiKgVaQ" style="color: #4A4A4F; text-decoration: none">YouTube</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 600; color: #1D1D1F">Contact</p>
+<a href="mailto:info@stutteringsociety.com" style="color: #4A4A4F; text-decoration: none">info@stutteringsociety.com</a>
+<address style="font-style: normal; line-height: 1.6; color: #4A4A4F">Stuttering Society ASBL<br>Chaussée d'Alsemberg 897<br>1180 Uccle, Belgium</address>
+</div>
+</div>
+<div style="border-top: 1px solid #D2D2D7; padding-top: 24px; display: flex; flex-wrap: wrap; gap: 12px 28px; justify-content: space-between; font-size: 13px; color: #6E6E73">
+<p style="margin: 0; line-height: 1.6">© 2026 Stuttering Society ASBL · Chaussée d'Alsemberg 897, 1180 Uccle, Belgium · Number RPM: 1026.679.177 · Email: <a href="mailto:info@stutteringsociety.com" style="color: #6E6E73">info@stutteringsociety.com</a></p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 20px">
+<a href="privacy.html" style="color: #4A4A4F; text-decoration: underline">Privacy Policy</a>
+<a href="terms.html" style="color: #4A4A4F; text-decoration: underline">Terms of Use</a>
+<a href="cookies.html" style="color: #4A4A4F; text-decoration: underline">Cookie Policy</a>
+<a href="accessibility.html" style="color: #4A4A4F; text-decoration: underline">Accessibility</a>
+</div>
+</div>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2400}}'>
+class Component extends DCLogic {
+renderVals() {
+return {
+news: [
+{ href: "article-strengths.html", img: "./assets/7b8b0cf0c9c6581409a5944e24cf2a23.jpg", tag: "Reflection", tone: "#EC6419", date: "16 February 2026", title: "10 strengths stuttering helped me develop", text: "Raiani on how living with a stutter built empathy, resilience, courage and self-compassion, and why she no longer wishes it away." },
+{ href: "article-maastricht.html", img: "./assets/b46ac4cf4ad9f34605bad66d599932d5.jpg", tag: "Talk", tone: "#2E2A2A", date: "30 January 2026", title: "Stuttering Society at Maastricht University", text: "Raiani gave a guest lecture opening a university course, on what stuttering is, why awareness matters and how students can support people who stutter." },
+{ href: "article-year2025.html", img: "./assets/e2143a1e7b4e2a8fe3a9b9e8e34a9fea.jpg", tag: "News", tone: "#4A3426", date: "18 December 2025", title: "Stuttering Society in 2025: a year of advocacy and connection", text: "StutterFest, the World Stuttering Congress in Finland, our first in-person Stutterviews, talks in Brussels and Brazil, and more." },
+{ href: "article-donation.html", img: "./assets/00c959b724a535a942b10c46a065c493.jpg", tag: "News", tone: "#33291E", date: "29 October 2025", title: "Stuttering Society receives its first philanthropic donation", text: "A donation from Kaira Fund will help us improve the website and grow the resources and support we offer." },
+{ href: "article-awareness-day.html", img: "./assets/ea24efae1943ad3b4071e28002012578.jpg", tag: "Video", tone: "#3D3A33", date: "22 October 2025", title: "Message for International Stuttering Awareness Day 2025", text: "A short video message from our founder for International Stuttering Awareness Day." },
+{ href: "article-diversity-coach.html", img: "./assets/e4d5bde7eb3e7872ea98ee9fde76ec5b.jpg", tag: "Interview", tone: "#2E2A2A", date: "9 December 2024", title: "Diversity coach talks about how to deal with the emotional aspects of stuttering", text: "How to deal with the emotions that come with stuttering, in conversation with a diversity coach." },
+{ href: "https://www.youtube.com/watch?v=Z6F70_oCG6g", img: "./assets/210fb76a6160d9bd5e7447d45c57ae7e.jpg", tag: "Interview", tone: "#4A3426", date: "23 August 2024", title: "The future of stuttering therapy, with Prof. Dr. Catherine Theys", text: "What her latest research shows about the brain regions linked to stuttering, and how it is studied." },
+{ href: "article-dont-let-anyone.html", img: "./assets/4603adcd06469870940251686569b132.jpg", tag: "Video", tone: "#33291E", date: "26 May 2024", title: "Don't let anyone tell you that you can't because you stutter!", text: "A short message of encouragement: stuttering should never set the limits of your ambitions." },
+{ href: "article-two-years.html", img: "./assets/ea5942c283be7393d8353740a69ab0ce.jpg", tag: "News", tone: "#3D3A33", date: "12 June 2023", title: "Two years of Stuttering Society", text: "Raiani looks back on the first two years: why she started, what it took, and the community that has grown since." },
+{ href: "article-speech-coach.html", img: "./assets/708f1b8057ff11b5278f0a7a2005c10b.jpg", tag: "Interview", tone: "#2E2A2A", date: "24 January 2022", title: "Author, speaker and speech coach reveals the secret of public speaking", text: "Techniques for speaking in public, from an author, speaker and speech coach." },
+{ href: "article-foreign-language.html", img: "./assets/e6c5f0de62ae1ae8f4e1f38b76a4a8e5.jpg", tag: "Reflection", tone: "#4A3426", date: "", title: "Stuttering in a foreign language", text: "Raiani on how her stuttering changes between Portuguese, Italian and English, and what that might tell us." },
+{ href: "article-be-yourself.html", img: "./assets/57c1ea803681106850cf047337a945af.png", tag: "Reflection", tone: "#4A3426", date: "", title: "Don’t Apologise for Being Yourself", text: "You don’t need anyone’s approval to be who you are. Raiani on self-confidence and self-love." },
+{ href: "article5-ways-to-help.html", img: "./assets/e7e854a57e6d213663353a8eccad9ea3.jpg", tag: "Guide", tone: "#33291E", date: "", title: "5 Ways to Help", text: "Be slow to judge and quick to support: five simple things listeners can do." },
+{ href: "article5-pieces-of-advice.html", img: "./assets/1fd0d087ab589015134ec8eb10005387.jpg", tag: "Guide", tone: "#4A3426", date: "", title: "5 Pieces of Advice If You Stutter", text: "Five encouraging pieces of advice to help you be your true self and chase your dreams." },
+{ href: "article5-quick-facts.html", img: "./assets/e8f4d0302ca34dfefa5762399a445658.jpg", tag: "Guide", tone: "#3D3A33", date: "", title: "5 Quick Facts About Stuttering", text: "Five key facts everyone should know to clear up the most common misconceptions." }
+]
+};
+}
+}
+</script>
+</body>
+</html>

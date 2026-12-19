@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Stuttering Society — Participer</title>
+<script src="./runtime/react.js"></script>
+<script src="./runtime/react-dom.js"></script>
+<script src="./runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#BF4B0D}a:hover{color:#8F380A}
+.ss-link:hover{text-decoration:underline}
+.ss-plan{display:flex;gap:14px;align-items:flex-start;border:2px solid #D2D2D7;border-radius:18px;padding:16px 18px;cursor:pointer;background:#FFFFFF;transition:border-color .15s ease,background .15s ease}
+.ss-plan:hover{border-color:#EC6419}
+.ss-plan:has(input:checked){border-color:#EC6419;background:#FFF4EC}
+.ss-plan:has(input:focus-visible){outline:3px solid #BF4B0D;outline-offset:2px}
+.ss-amt{display:none}
+form:has(#plan-paid:checked) .ss-amt{display:flex}
+.ss-btn{transition:transform .2s ease}
+.ss-btn:hover{transform:translateY(-1px)}
+.ss-card{transition:transform .2s ease}
+.ss-card:hover{transform:translateY(-3px)}
+.ss-field{border:1.5px solid #D2D2D7;border-radius:14px;padding:12px 14px;font:inherit;font-size:17px;color:#1D1D1F;background:#FFFFFF;min-height:48px;box-sizing:border-box;width:100%}
+.ss-field:focus{outline:2px solid #EC6419;outline-offset:1px;border-color:#EC6419}
+@media (max-width: 720px){.ss-nav-links{display:none !important}}
+</style>
+</helmet>
+<div style="font-family: 'Barlow', 'DIN Next', 'Helvetica Neue', sans-serif; color: #1D1D1F; background: #FFFFFF; width: 100%; -webkit-font-smoothing: antialiased">
+
+<header style="border-bottom: 1px solid #E8E8ED; background: #FFFFFF">
+<nav aria-label="Principal" style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<a href="index-fr.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #1D1D1F">
+<img src="./assets/14c2399e06f89e138400d6b563feaf4e.png" alt="" style="width: 38px; height: auto; display: block">
+<span style="font-weight: 600; font-size: 17px; letter-spacing: -.01em">Stuttering Society</span>
+</a>
+<div class="ss-nav-links" style="display: flex; align-items: center; gap: 22px; font-size: 15px">
+<a href="about-fr.html" style="color: #4A4A4F; text-decoration: none">À propos</a>
+<a href="what-we-do-fr.html" style="color: #4A4A4F; text-decoration: none">Ce que nous faisons</a>
+<a href="events-fr.html" style="color: #4A4A4F; text-decoration: none">Événements</a>
+<a href="stories-fr.html" style="color: #4A4A4F; text-decoration: none">Histoires</a>
+<a href="learn-fr.html" style="color: #4A4A4F; text-decoration: none">Apprendre</a>
+<a href="find-help-fr.html" style="color: #4A4A4F; text-decoration: none">Trouver de l'aide</a>
+<a href="organisations-fr.html" style="color: #4A4A4F; text-decoration: none">Pour les organisations</a>
+<a href="get-involved-fr.html" aria-current="page" style="color: #1D1D1F; text-decoration: none; font-weight: 600">S’impliquer</a>
+</div>
+<div style="display: flex; align-items: center; gap: 18px; font-size: 14px">
+<a class="ss-btn" href="#join" aria-current="page" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; box-sizing: border-box; padding: 0 18px; border-radius: 999px; border: 1.5px solid #EC6419; background: #EC6419; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 15px">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"></path></svg>
+Soutenir</a>
+<div role="group" aria-label="Langue" style="display: flex; gap: 10px">
+<a href="get-involved.html" style="color: #6E6E73; text-decoration: none">EN</a>
+<a href="#" aria-current="true" style="color: #1D1D1F; text-decoration: none; font-weight: 600">FR</a>
+<a href="get-involved-pt.html" style="color: #6E6E73; text-decoration: none">PT</a>
+</div>
+</div>
+</nav>
+</header>
+
+<section aria-labelledby="gi-h" style="padding: 110px 24px 80px">
+<div style="max-width: 980px; margin: 0 auto; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 20px">
+<p style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #BF4B0D">Participer</p>
+<h1 id="gi-h" style="margin: 0; font-size: clamp(42px, 6.4vw, 84px); line-height: 1.02; font-weight: 700; letter-spacing: -.035em">Il y a une place pour vous <span style="color: #EC6419">dans cette histoire.</span></h1>
+<p style="margin: 0; font-size: clamp(19px, 2vw, 23px); line-height: 1.45; color: #4A4A4F; max-width: 680px">Rejoignez-nous, donnez un coup de main ou aidez-nous à continuer. Chaque voix renforce la communauté.</p>
+<nav aria-label="Façons de participer" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 8px">
+<a href="#join" style="font-size: 16px; font-weight: 600; padding: 10px 18px; border-radius: 999px; background: #F5F5F7; color: #1D1D1F; text-decoration: none">Devenir membre</a>
+<a href="#volunteer" style="font-size: 16px; font-weight: 600; padding: 10px 18px; border-radius: 999px; background: #F5F5F7; color: #1D1D1F; text-decoration: none">Devenir bénévole</a>
+<a href="#donate" style="font-size: 16px; font-weight: 600; padding: 10px 18px; border-radius: 999px; background: #F5F5F7; color: #1D1D1F; text-decoration: none">Faire un don</a>
+<a href="#partner" style="font-size: 16px; font-weight: 600; padding: 10px 18px; border-radius: 999px; background: #F5F5F7; color: #1D1D1F; text-decoration: none">Devenir partenaire</a>
+<a href="#community" style="font-size: 16px; font-weight: 600; padding: 10px 18px; border-radius: 999px; background: #F5F5F7; color: #1D1D1F; text-decoration: none">Communauté</a>
+</nav>
+</div>
+</section>
+
+<section id="join" aria-labelledby="join-h" style="padding: 0 24px 120px">
+<div style="max-width: 1200px; margin: 0 auto; background: #F5F5F7; border-radius: 32px; padding: clamp(36px, 5vw, 64px); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #BF4B0D">Devenir membre</p>
+<h2 id="join-h" style="margin: 0; font-size: clamp(34px, 4.2vw, 52px); line-height: 1.06; font-weight: 700; letter-spacing: -.03em">Devenez <span style="color: #EC6419">membre de soutien.</span></h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.55; color: #4A4A4F">Adhérez gratuitement ou ajoutez une petite contribution annuelle. En tant que membre sympathisant de Stuttering Society ASBL, vous soutenez notre mission et restez proche de ce que nous faisons. Nous faisons fonctionner cette plateforme grâce au temps de bénévoles depuis des années, et chaque contribution aide à la garder gratuite pour toutes celles et ceux qui en ont besoin.</p>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; font-size: 17px; color: #3A3A3F">
+<sc-for list="{{perks}}" as="pk" hint-placeholder-count="3">
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EC6419" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 auto; margin-top: 1px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>{{pk}}</li>
+</sc-for>
+</ul>
+</div>
+<form aria-label="Devenir membre de soutien" action="https://submitkit.dev/api/f/cmxref8ia0009spjtpnh4cil2" method="post" style="flex: 1 1 480px; background: #FFFFFF; border-radius: 24px; padding: 32px; box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px"><input type="text" name="_honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0"><input type="hidden" name="page_language" value="Français"><input type="hidden" name="form_type" value="Supporting member">
+<fieldset style="grid-column: 1 / -1; border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px"><legend style="padding: 0; margin: 0 0 12px; font-size: 15px; font-weight: 600">Comment souhaitez-vous participer ?</legend>
+<label class="ss-plan" for="plan-free"><input id="plan-free" type="radio" name="plan" value="free" checked="" style="width: 22px; height: 22px; margin: 2px 0 0; accent-color: #EC6419; flex: 0 0 auto"><span style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 18px; font-weight: 700">Membre gratuit</span><span style="font-size: 15px; line-height: 1.45; color: #4A4A4F">Adhérez sans frais. Vous recevez nos actualités et nos invitations, et vous ajoutez votre voix à notre communauté.</span></span></label>
+<label class="ss-plan" for="plan-paid"><input id="plan-paid" type="radio" name="plan" value="supporter" style="width: 22px; height: 22px; margin: 2px 0 0; accent-color: #EC6419; flex: 0 0 auto"><span style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 18px; font-weight: 700">Membre de soutien · 10 € par an <span style="font-weight: 600; font-size: 13px; letter-spacing: .04em; text-transform: uppercase; color: #BF4B0D; margin-left: 6px">Suggéré</span></span><span style="font-size: 15px; line-height: 1.45; color: #4A4A4F">Tout ce qui est inclus dans l'offre gratuite, et votre contribution aide à couvrir les frais de fonctionnement. Si 10 € est trop, payez ce que vous pouvez.</span></span></label>
+</fieldset>
+<div class="ss-amt" style="grid-column: 1 / -1; flex-direction: column; gap: 6px"><label for="j-amount" style="font-size: 15px; font-weight: 600">Montant par an (€)</label><input id="j-amount" name="amount" class="ss-field" type="number" min="1" step="1" value="10" inputmode="numeric" style="max-width: 200px"><span style="font-size: 14px; color: #6E6E73">Après votre inscription, nous vous enverrons par e-mail la marche à suivre pour payer.</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="j-name" style="font-size: 15px; font-weight: 600">Prénom</label><input id="j-name" required name="name" class="ss-field" type="text" autocomplete="given-name"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="j-email" style="font-size: 15px; font-weight: 600">E-mail</label><input id="j-email" required name="email" class="ss-field" type="email" autocomplete="email"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="j-country" style="font-size: 15px; font-weight: 600">Pays</label><input id="j-country" name="country" class="ss-field" type="text" autocomplete="country-name"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="j-lang" style="font-size: 15px; font-weight: 600">Langue préférée</label><select id="j-lang" name="preferred_language" class="ss-field"><option>English</option><option>Français</option><option>Português</option></select></div>
+<div style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px"><label for="j-heard" style="font-size: 15px; font-weight: 600">Comment avez-vous connu Stuttering Society ? <span style="font-weight: 400; color: #6E6E73">(facultatif)</span></label><select id="j-heard" name="heard_about_us" class="ss-field"><option value="">Choisissez une option</option><option>Instagram</option><option>Facebook</option><option>YouTube</option><option>Un(e) ami(e) ou un membre de la famille</option><option>Un(e) orthophoniste</option><option>Une conférence ou un événement</option><option>Un moteur de recherche</option><option>Autre</option></select></div>
+<label style="grid-column: 1 / -1; display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.45; color: #1D1D1F; cursor: pointer"><input type="checkbox" name="membership_request" value="Yes" required style="width: 22px; height: 22px; margin: 1px 0 0; accent-color: #EC6419; flex: 0 0 auto">Je souhaite devenir membre de soutien (membre sympathisant) de Stuttering Society ASBL.</label>
+<label style="grid-column: 1 / -1; display: flex; gap: 12px; align-items: flex-start; font-size: 15px; line-height: 1.45; color: #4A4A4F; cursor: pointer"><input type="checkbox" name="consent" value="Yes" required style="width: 22px; height: 22px; margin: 1px 0 0; accent-color: #EC6419; flex: 0 0 auto"><span>J'accepte que Stuttering Society conserve ces données pour me tenir informé(e), comme décrit dans la <a href="privacy-fr.html" style="color: #BF4B0D">politique de confidentialité</a>. Je peux me retirer à tout moment.</span></label>
+<button type="submit" class="ss-btn" style="grid-column: 1 / -1; justify-self: start; border: 0; cursor: pointer; background: #EC6419; color: #FFFFFF; font: inherit; font-weight: 700; font-size: 19px; padding: 0 32px; border-radius: 999px; min-height: 52px">Devenir membre</button>
+<p style="grid-column: 1 / -1; margin: 0; font-size: 14px; line-height: 1.5; color: #6E6E73">Votre message est transmis de façon sécurisée à notre équipe. Le formulaire ne fonctionne pas ? Écrivez à <a href="mailto:info@stutteringsociety.com" style="color: #BF4B0D; font-weight: 600">info@stutteringsociety.com</a></p>
+</form>
+</div>
+</section>
+
+<section id="volunteer" aria-labelledby="vol-h" style="padding: 0 24px 140px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="text-align: center; display: flex; flex-direction: column; gap: 14px; align-items: center">
+<p style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #BF4B0D">Devenir bénévole</p>
+<h2 id="vol-h" style="margin: 0; font-size: clamp(34px, 4.6vw, 58px); line-height: 1.05; font-weight: 700; letter-spacing: -.03em">Donnez un peu de temps. <span style="color: #EC6419">Faites une grande différence.</span></h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.5; color: #4A4A4F; max-width: 640px">Nous sommes une petite équipe avec de grands projets. Choisissez ce qui vous convient.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px">
+<sc-for list="{{roles}}" as="r" hint-placeholder-count="5">
+<article style="background: #F5F5F7; border-radius: 24px; padding: 28px 24px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #BF4B0D">{{r.where}}</span>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.15; font-weight: 700; letter-spacing: -.01em">{{r.title}}</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #4A4A4F">{{r.desc}}</p>
+</article>
+</sc-for>
+</div>
+<div style="text-align: center">
+<a class="ss-btn" href="#help-form" style="background: #1D1D1F; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 19px; padding: 14px 30px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Je veux aider</a>
+</div>
+</div>
+</section>
+
+<section id="help-form" aria-labelledby="help-h" style="padding: 0 24px 140px">
+<div style="max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="text-align: center; display: flex; flex-direction: column; gap: 14px; align-items: center">
+<p style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #BF4B0D">Formulaire de bénévolat</p>
+<h2 id="help-h" style="margin: 0; font-size: clamp(32px, 4.2vw, 52px); line-height: 1.06; font-weight: 700; letter-spacing: -.03em">Dites-nous comment <span style="color: #EC6419">vous aimeriez aider.</span></h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.5; color: #4A4A4F; max-width: 600px">Choisissez une ou plusieurs façons, ajoutez un message et nous reviendrons vers vous.</p>
+</div>
+<form aria-label="Je veux aider" action="https://submitkit.dev/api/f/cmxref8ia0009spjtpnh4cil2" method="post" style="background: #F5F5F7; border-radius: 28px; padding: clamp(24px, 4vw, 40px); box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px">
+<input type="text" name="_honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0"><input type="hidden" name="page_language" value="Français">
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="hf-name" style="font-size: 15px; font-weight: 600">Prénom</label><input id="hf-name" name="name" class="ss-field" type="text" autocomplete="given-name" required></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="hf-email" style="font-size: 15px; font-weight: 600">E-mail</label><input id="hf-email" name="email" class="ss-field" type="email" autocomplete="email" required></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="hf-country" style="font-size: 15px; font-weight: 600">Pays</label><input id="hf-country" name="country" class="ss-field" type="text" autocomplete="country-name"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="hf-lang" style="font-size: 15px; font-weight: 600">Langue préférée</label><select id="hf-lang" name="lang" class="ss-field"><option>Français</option><option>English</option><option>Português</option></select></div>
+<fieldset style="grid-column: 1 / -1; border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px"><legend style="padding: 0; margin: 0 0 12px; font-size: 17px; font-weight: 700">Comment aimeriez-vous aider ?</legend><label style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.45; cursor: pointer"><input type="checkbox" name="help_1" value="Modérer un groupe WhatsApp" style="width: 22px; height: 22px; margin: 1px 0 0; accent-color: #EC6419; flex: 0 0 auto"><span>Modérer un groupe WhatsApp</span></label><label style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.45; cursor: pointer"><input type="checkbox" name="help_2" value="Être écoutant(e) pair" style="width: 22px; height: 22px; margin: 1px 0 0; accent-color: #EC6419; flex: 0 0 auto"><span>Être écoutant(e) pair</span></label><label style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.45; cursor: pointer"><input type="checkbox" name="help_3" value="Traduire des contenus" style="width: 22px; height: 22px; margin: 1px 0 0; accent-color: #EC6419; flex: 0 0 auto"><span>Traduire des contenus</span></label><label style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.45; cursor: pointer"><input type="checkbox" name="help_4" value="Aider à organiser un événement" style="width: 22px; height: 22px; margin: 1px 0 0; accent-color: #EC6419; flex: 0 0 auto"><span>Aider à organiser un événement</span></label><label style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.45; cursor: pointer"><input type="checkbox" name="help_5" value="Réseaux sociaux et communication" style="width: 22px; height: 22px; margin: 1px 0 0; accent-color: #EC6419; flex: 0 0 auto"><span>Réseaux sociaux et communication</span></label><label style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.45; cursor: pointer"><input type="checkbox" name="help_6" value="Partager mon témoignage ou prendre la parole lors d'un événement" style="width: 22px; height: 22px; margin: 1px 0 0; accent-color: #EC6419; flex: 0 0 auto"><span>Partager mon témoignage ou prendre la parole lors d'un événement</span></label><label style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.45; cursor: pointer"><input type="checkbox" name="help_7" value="Offrir mes compétences professionnelles (design, tech, juridique, collecte de fonds…)" style="width: 22px; height: 22px; margin: 1px 0 0; accent-color: #EC6419; flex: 0 0 auto"><span>Offrir mes compétences professionnelles (design, tech, juridique, collecte de fonds…)</span></label><label style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.45; cursor: pointer"><input type="checkbox" name="help_8" value="Autre chose" style="width: 22px; height: 22px; margin: 1px 0 0; accent-color: #EC6419; flex: 0 0 auto"><span>Autre chose</span></label></fieldset>
+<div style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px"><label for="hf-msg" style="font-size: 15px; font-weight: 600">Votre message</label><textarea id="hf-msg" name="message" class="ss-field" rows="5" placeholder="Parlez-nous un peu de vous et de vos disponibilités." style="min-height: 140px; resize: vertical"></textarea></div>
+<label style="grid-column: 1 / -1; display: flex; gap: 12px; align-items: flex-start; font-size: 15px; line-height: 1.45; color: #4A4A4F; cursor: pointer"><input type="checkbox" name="consent" value="Yes" required="" style="width: 22px; height: 22px; margin: 1px 0 0; accent-color: #EC6419; flex: 0 0 auto"><span>J'accepte que Stuttering Society utilise ces données pour me répondre, comme décrit dans la <a href="privacy-fr.html" style="color: #BF4B0D">politique de confidentialité</a>.</span></label>
+<button type="submit" class="ss-btn" style="grid-column: 1 / -1; justify-self: start; border: 0; cursor: pointer; background: #EC6419; color: #FFFFFF; font: inherit; font-weight: 700; font-size: 19px; padding: 0 32px; border-radius: 999px; min-height: 52px">Envoyer mon message</button>
+<p style="grid-column: 1 / -1; margin: 0; font-size: 14px; line-height: 1.5; color: #6E6E73">Votre message est transmis de façon sécurisée à notre équipe. Le formulaire ne fonctionne pas ? Écrivez à <a href="mailto:info@stutteringsociety.com" style="color: #BF4B0D; font-weight: 600">info@stutteringsociety.com</a></p>
+</form>
+</div>
+</section>
+
+<section id="story-form" aria-labelledby="sf-h" style="padding: 0 24px 140px">
+<div style="max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="text-align: center; display: flex; flex-direction: column; gap: 14px; align-items: center">
+<p style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #BF4B0D">Partagez votre histoire</p>
+<h2 id="sf-h" style="margin: 0; font-size: clamp(32px, 4.2vw, 52px); line-height: 1.06; font-weight: 700; letter-spacing: -.03em">Votre histoire <span style="color: #EC6419">peut aider quelqu'un d'autre.</span></h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.5; color: #4A4A4F; max-width: 600px">Parlez-nous un peu de vous et de votre histoire. Rien n'est publié sans votre accord sur la version finale.</p>
+</div>
+<form aria-label="Partagez votre histoire" action="https://submitkit.dev/api/f/cmxref8ia0009spjtpnh4cil2" method="post" style="background: #F5F5F7; border-radius: 28px; padding: clamp(24px, 4vw, 40px); box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px">
+<input type="text" name="_honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0"><input type="hidden" name="page_language" value="Français"><input type="hidden" name="form_type" value="Share my story">
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="sf-name" style="font-size: 15px; font-weight: 600">Prénom</label><input id="sf-name" name="name" class="ss-field" type="text" autocomplete="given-name" required></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="sf-email" style="font-size: 15px; font-weight: 600">E-mail</label><input id="sf-email" name="email" class="ss-field" type="email" autocomplete="email" required></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="sf-country" style="font-size: 15px; font-weight: 600">Pays</label><input id="sf-country" name="country" class="ss-field" type="text" autocomplete="country-name"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="sf-lang" style="font-size: 15px; font-weight: 600">Langue de votre histoire</label><select id="sf-lang" name="story_language" class="ss-field"><option>Français</option><option>English</option><option>Português</option><option>Autre</option></select></div>
+<div style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px"><label for="sf-msg" style="font-size: 15px; font-weight: 600">Votre histoire ou idée</label><textarea id="sf-msg" name="message" class="ss-field" rows="6" required placeholder="Racontez un peu votre histoire, ou celle que vous aimeriez partager." style="min-height: 160px; resize: vertical"></textarea></div>
+<label style="grid-column: 1 / -1; display: flex; gap: 12px; align-items: flex-start; font-size: 15px; line-height: 1.45; color: #4A4A4F; cursor: pointer"><input type="checkbox" name="consent" value="Yes" required style="width: 22px; height: 22px; margin: 1px 0 0; accent-color: #EC6419; flex: 0 0 auto"><span>J'accepte que Stuttering Society ASBL utilise ces données pour me répondre, comme décrit dans la <a href="privacy-fr.html" style="color: #BF4B0D">politique de confidentialité</a>.</span></label>
+<button type="submit" class="ss-btn" style="grid-column: 1 / -1; justify-self: start; border: 0; cursor: pointer; background: #EC6419; color: #FFFFFF; font: inherit; font-weight: 700; font-size: 19px; padding: 0 32px; border-radius: 999px; min-height: 52px">Envoyer mon message</button>
+<p style="grid-column: 1 / -1; margin: 0; font-size: 14px; line-height: 1.5; color: #6E6E73">Votre message est transmis de façon sécurisée à notre équipe. Le formulaire ne fonctionne pas ? Écrivez à <a href="mailto:info@stutteringsociety.com" style="color: #BF4B0D; font-weight: 600">info@stutteringsociety.com</a></p>
+</form>
+</div>
+</section>
+<section id="partner-form" aria-labelledby="pf-h" style="padding: 0 24px 140px">
+<div style="max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="text-align: center; display: flex; flex-direction: column; gap: 14px; align-items: center">
+<p style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #BF4B0D">Partenariats</p>
+<h2 id="pf-h" style="margin: 0; font-size: clamp(32px, 4.2vw, 52px); line-height: 1.06; font-weight: 700; letter-spacing: -.03em">Travaillons <span style="color: #EC6419">ensemble.</span></h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.5; color: #4A4A4F; max-width: 600px">Parlez-nous de votre organisation et de la façon dont nous pourrions travailler ensemble.</p>
+</div>
+<form aria-label="Partenariats" action="https://submitkit.dev/api/f/cmxref8ia0009spjtpnh4cil2" method="post" style="background: #F5F5F7; border-radius: 28px; padding: clamp(24px, 4vw, 40px); box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px">
+<input type="text" name="_honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0"><input type="hidden" name="page_language" value="Français"><input type="hidden" name="form_type" value="Partnership">
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="pf-org" style="font-size: 15px; font-weight: 600">Organisation</label><input id="pf-org" name="organisation" class="ss-field" type="text" required></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="pf-name" style="font-size: 15px; font-weight: 600">Votre nom</label><input id="pf-name" name="name" class="ss-field" type="text" autocomplete="name" required></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="pf-email" style="font-size: 15px; font-weight: 600">E-mail</label><input id="pf-email" name="email" class="ss-field" type="email" autocomplete="email" required></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="pf-web" style="font-size: 15px; font-weight: 600">Site web</label><input id="pf-web" name="website" class="ss-field" type="url" autocomplete="url"></div>
+<div style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px"><label for="pf-msg" style="font-size: 15px; font-weight: 600">Comment aimeriez-vous travailler avec nous ?</label><textarea id="pf-msg" name="message" class="ss-field" rows="5" required placeholder="Quelques lignes suffisent. Nous reviendrons vers vous avec des questions." style="min-height: 140px; resize: vertical"></textarea></div>
+<label style="grid-column: 1 / -1; display: flex; gap: 12px; align-items: flex-start; font-size: 15px; line-height: 1.45; color: #4A4A4F; cursor: pointer"><input type="checkbox" name="consent" value="Yes" required style="width: 22px; height: 22px; margin: 1px 0 0; accent-color: #EC6419; flex: 0 0 auto"><span>J'accepte que Stuttering Society ASBL utilise ces données pour me répondre, comme décrit dans la <a href="privacy-fr.html" style="color: #BF4B0D">politique de confidentialité</a>.</span></label>
+<button type="submit" class="ss-btn" style="grid-column: 1 / -1; justify-self: start; border: 0; cursor: pointer; background: #EC6419; color: #FFFFFF; font: inherit; font-weight: 700; font-size: 19px; padding: 0 32px; border-radius: 999px; min-height: 52px">Envoyer mon message</button>
+<p style="grid-column: 1 / -1; margin: 0; font-size: 14px; line-height: 1.5; color: #6E6E73">Votre message est transmis de façon sécurisée à notre équipe. Le formulaire ne fonctionne pas ? Écrivez à <a href="mailto:info@stutteringsociety.com" style="color: #BF4B0D; font-weight: 600">info@stutteringsociety.com</a></p>
+</form>
+</div>
+</section>
+<section id="donate" aria-labelledby="don-h" style="padding: 140px 24px; background: #17120E; color: #FFFFFF">
+<div style="max-width: 1100px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 440px; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #DCAA25">Faire un don</p>
+<h2 id="don-h" style="margin: 0; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.06; font-weight: 700; letter-spacing: -.03em">Aidez-nous à garder notre travail <span style="color: #EC6419">gratuit pour tous.</span></h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.55; color: rgba(255,255,255,.82)">Tout ce que nous offrons aux personnes qui bégaient et à leurs familles est gratuit. Votre don, grand ou petit, le rend possible.</p>
+<a class="ss-btn" href="https://buy.stripe.com/14A9AM5oE0Qo4Nv4uV0Jq00" style="align-self: flex-start; margin-top: 8px; background: #EC6419; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 19px; padding: 14px 32px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px"><svg width="18" height="18" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"></path></svg>Faire un don</a>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: rgba(255,255,255,.6)">Paiement sécurisé via Stripe. Pour le moment, Stuttering Society ASBL ne peut pas délivrer d'attestations fiscales pour les dons.</p>
+</div>
+<ul style="flex: 1 1 380px; list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px">
+<sc-for list="{{funds}}" as="f" hint-placeholder-count="3">
+<li style="background: #241C16; border-radius: 20px; padding: 22px 24px; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 19px; font-weight: 700">{{f.t}}</span>
+<span style="font-size: 16px; line-height: 1.5; color: rgba(255,255,255,.75)">{{f.d}}</span>
+</li>
+</sc-for>
+</ul>
+</div>
+</section>
+
+<section id="partner" aria-labelledby="par-h" style="padding: 140px 24px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px">
+<div style="background: #F5F5F7; border-radius: 28px; padding: 40px; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #BF4B0D">Devenir partenaire</p>
+<h2 id="par-h" style="margin: 0; font-size: 34px; line-height: 1.1; font-weight: 700; letter-spacing: -.02em">Pour les associations, bailleurs de fonds et entreprises</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #4A4A4F">Travaillez avec nous sur un projet, soutenez notre mission ou apportez une formation à l'inclusion dans votre organisation.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: auto; padding-top: 8px; font-size: 17px; font-weight: 600">
+<a class="ss-link" href="#partner-form" style="text-decoration: none; color: #BF4B0D">Proposer un partenariat →</a>
+<a class="ss-link" href="organisations-fr.html" style="text-decoration: none; color: #BF4B0D">Conférences et formations →</a>
+</div>
+</div>
+<div style="background: #F5F5F7; border-radius: 28px; padding: 40px; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #BF4B0D">Partagez votre histoire</p>
+<h2 style="margin: 0; font-size: 34px; line-height: 1.1; font-weight: 700; letter-spacing: -.02em">Votre voix peut être un tournant dans la vie de quelqu'un</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #4A4A4F">Écrivez-la, enregistrez-la ou racontez-la lors d'un entretien. Sous votre nom, sous pseudonyme ou uniquement au sein de la communauté.</p>
+<a class="ss-link" href="#story-form" style="margin-top: auto; padding-top: 8px; font-size: 17px; font-weight: 600; text-decoration: none; color: #BF4B0D">Partager mon histoire →</a>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 20px">
+<sc-for list="{{partners}}" as="p" hint-placeholder-count="5">
+<a href="{{p.url}}" target="_blank" rel="noopener" style="width: 180px; height: 84px; padding: 8px 12px; box-sizing: border-box; display: flex; align-items: center; justify-content: center"><img src="{{p.logo}}" alt="{{p.name}}" style="max-width: 100%; max-height: 64px; object-fit: contain; display: block"></a>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section id="community" aria-labelledby="com-h" style="padding: 0 24px 140px">
+<div style="max-width: 1200px; margin: 0 auto; border: 2px dashed #E8C9B4; border-radius: 32px; padding: clamp(36px, 5vw, 64px); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+<div style="flex: 1 1 460px; display: flex; flex-direction: column; gap: 14px">
+<span style="align-self: flex-start; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 6px 12px; border-radius: 999px; background: #FCE9DD; color: #8F380A">En reconstruction</span>
+<h2 id="com-h" style="margin: 0; font-size: clamp(32px, 4vw, 48px); line-height: 1.08; font-weight: 700; letter-spacing: -.03em">Notre espace communautaire <span style="color: #EC6419">est en cours de reconstruction.</span></h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #4A4A4F">Nous reconstruisons un espace plus simple et plus sûr pour se rencontrer, partager et discuter, dans votre langue. En attendant, rejoignez notre groupe WhatsApp. Nous mettons en place des groupes en portugais, en anglais, en espagnol et en français.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #4A4A4F">Aimeriez-vous modérer ou administrer un groupe dans votre langue, par exemple l'arabe ? Écrivez-nous pour nous dire que vous souhaitez être bénévole.</p>
+</div>
+<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start">
+<a class="ss-btn" href="https://chat.whatsapp.com/KnOJdrZcJRJEGjmoUrIT3V?s=sh&amp;p=i&amp;iam=2" target="_blank" rel="noopener noreferrer" style="background: #EC6419; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 18px; padding: 14px 28px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Rejoindre notre groupe WhatsApp</a>
+<a class="ss-btn" href="#help-form" style="background: #1D1D1F; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 18px; padding: 14px 28px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Devenir modérateur ou modératrice de groupe</a><p style="margin: 14px 0 0; font-size: 15px; line-height: 1.5; color: #6E6E73; text-align: left">Le bouton ne s'ouvre pas ? Écrivez à <a href="mailto:info@stutteringsociety.com" style="color: #BF4B0D; font-weight: 600">info@stutteringsociety.com</a></p>
+</div>
+</div>
+</section>
+
+<footer style="background: #F5F5F7; padding: 64px 24px 40px; font-size: 14px; color: #4A4A4F">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 600; color: #1D1D1F">À propos</p>
+<a href="about-fr.html" style="color: #4A4A4F; text-decoration: none">Notre histoire</a>
+<a href="about-fr.html" style="color: #4A4A4F; text-decoration: none">Équipe</a>
+<a href="what-we-do-fr.html" style="color: #4A4A4F; text-decoration: none">Ce que nous faisons</a>
+<a href="about-fr.html" style="color: #4A4A4F; text-decoration: none">Notre contribution à l'ODD 10</a>
+<a href="about-fr.html" style="color: #4A4A4F; text-decoration: none">Partenaires</a>
+<a href="news-fr.html" style="color: #4A4A4F; text-decoration: none">Actualités</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 600; color: #1D1D1F">Participer</p>
+<a href="#join" style="color: #4A4A4F; text-decoration: none">Devenir membre</a>
+<a href="#volunteer" style="color: #4A4A4F; text-decoration: none">Devenir bénévole</a>
+<a href="#donate" style="color: #4A4A4F; text-decoration: none">Faire un don</a>
+<a href="events-fr.html" style="color: #4A4A4F; text-decoration: none">Événements</a>
+<a href="stories-fr.html" style="color: #4A4A4F; text-decoration: none">Partagez votre histoire</a>
+<a href="organisations-fr.html" style="color: #4A4A4F; text-decoration: none">Conférences et formations</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 600; color: #1D1D1F">Suivez-nous</p>
+<a href="https://www.instagram.com/StutteringSociety" style="color: #4A4A4F; text-decoration: none">Instagram</a>
+<a href="https://www.facebook.com/StutteringSociety" style="color: #4A4A4F; text-decoration: none">Facebook</a>
+<a href="https://www.youtube.com/channel/UCS9cY3d4j2V-m_ojHiKgVaQ" style="color: #4A4A4F; text-decoration: none">YouTube</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 600; color: #1D1D1F">Contact</p>
+<a href="mailto:info@stutteringsociety.com" style="color: #4A4A4F; text-decoration: none">info@stutteringsociety.com</a>
+<address style="font-style: normal; line-height: 1.6; color: #4A4A4F">Stuttering Society ASBL<br>Chaussée d'Alsemberg 897<br>1180 Uccle, Belgique</address>
+</div>
+</div>
+<div style="border-top: 1px solid #D2D2D7; padding-top: 24px; display: flex; flex-wrap: wrap; gap: 12px 28px; justify-content: space-between; font-size: 13px; color: #6E6E73">
+<p style="margin: 0; line-height: 1.6">© 2026 Stuttering Society ASBL · Chaussée d'Alsemberg 897, 1180 Uccle, Belgique · N° RPM : 1026.679.177 · E-mail : <a href="mailto:info@stutteringsociety.com" style="color: #6E6E73">info@stutteringsociety.com</a></p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 20px">
+<a href="privacy-fr.html" style="color: #4A4A4F; text-decoration: underline">Politique de confidentialité</a>
+<a href="terms-fr.html" style="color: #4A4A4F; text-decoration: underline">Conditions d'utilisation</a>
+<a href="cookies-fr.html" style="color: #4A4A4F; text-decoration: underline">Politique de cookies</a>
+<a href="accessibility-fr.html" style="color: #4A4A4F; text-decoration: underline">Accessibilité</a>
+</div>
+</div>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":7800}}'>
+class Component extends DCLogic {
+renderVals() {
+return {
+perks: [
+'Des nouvelles de nos histoires, événements et projets',
+'Des invitations aux rencontres et aux sessions en direct de Stutterviews',
+'Votre soutien compte lorsque nous prenons la parole pour les personnes qui bégaient'
+],
+roles: [
+{ where: 'En ligne', title: 'Modérateur / modératrice de groupe', desc: 'Aidez à garder nos groupes communautaires sûrs et accueillants, dans votre langue.' },
+{ where: 'En ligne ou par téléphone', title: 'Écoutant(e) entre pairs', desc: 'Répondez aux demandes « Parlez à quelqu\'un » en tant que bénévole qui bégaie. Encore en développement : nous cherchons notre premier écoutant.' },
+{ where: 'En ligne', title: 'Traducteur / traductrice', desc: 'Aidez-nous à garder nos contenus en anglais, en français et en portugais synchronisés, et à porter histoires et guides vers davantage de langues.' },
+{ where: 'Organisez un événement dans votre ville', title: 'Aide pour les événements', desc: 'Aidez à organiser des rencontres, du lieu à l\'accueil.' }
+],
+funds: [
+{ t: 'Rencontres et événements', d: 'Des lieux où les personnes qui bégaient peuvent se retrouver en personne et en ligne.' },
+{ t: 'Entretiens', d: 'Enregistrer, monter et partager les voix de notre communauté.' },
+{ t: 'Sensibilisation', d: 'Conférences dans les écoles et les universités, et guides gratuits pour les familles.' }
+],
+partners: [
+{ name: 'ABRA Gagueira', url: 'https://www.abragagueira.org.br/', logo: './assets/e3f84ff4c9fae194a832bfc58593944b.png' },
+{ name: 'Kaira Fund', url: 'https://kairafund.org/', logo: './assets/c70d8418b3057cc7599d9db03be37eea.png' },
+{ name: 'Stamily', url: 'https://www.stamily.org/', logo: './assets/8c7894bfe14f91464cc384ade82790ad.png' },
+{ name: 'WeAreFounders', url: 'https://www.becentral.org/wearefounders', logo: './assets/639260800c010b5cbf3cdeade35a6368.png' },
+{ name: 'APB Belgique', url: 'https://www.begayer.be/', logo: './assets/3397d1d8b505915e1640a9a1322bd1f3.png' }
+]
+};
+}
+}
+</script>
+</body>
+</html>

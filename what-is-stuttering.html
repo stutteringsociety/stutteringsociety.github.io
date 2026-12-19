@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Stuttering Society — What is stuttering?</title>
+<script src="./runtime/react.js"></script>
+<script src="./runtime/react-dom.js"></script>
+<script src="./runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#BF4B0D}a:hover{color:#8F380A}
+.ss-link:hover{text-decoration:underline}
+.ss-btn{transition:transform .2s ease}
+.ss-btn:hover{transform:translateY(-1px)}
+.ss-card{transition:transform .2s ease}
+.ss-card:hover{transform:translateY(-3px)}
+@media (max-width: 720px){.ss-nav-links{display:none !important}}
+</style>
+</helmet>
+<div style="font-family: 'Barlow', 'DIN Next', 'Helvetica Neue', sans-serif; color: #1D1D1F; background: #FFFFFF; width: 100%; -webkit-font-smoothing: antialiased">
+
+<header style="border-bottom: 1px solid #E8E8ED; background: #FFFFFF">
+<nav aria-label="Main" style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<a href="index.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #1D1D1F">
+<img src="./assets/14c2399e06f89e138400d6b563feaf4e.png" alt="" style="width: 38px; height: auto; display: block">
+<span style="font-weight: 600; font-size: 17px; letter-spacing: -.01em">Stuttering Society</span>
+</a>
+<div class="ss-nav-links" style="display: flex; align-items: center; gap: 22px; font-size: 15px">
+<a href="about.html" style="color: #4A4A4F; text-decoration: none">About</a>
+<a href="what-we-do.html" style="color: #4A4A4F; text-decoration: none">What we do</a>
+<a href="events.html" style="color: #4A4A4F; text-decoration: none">Events</a>
+<a href="stories.html" style="color: #4A4A4F; text-decoration: none">Stories</a>
+<a href="learn.html" aria-current="page" style="color: #1D1D1F; text-decoration: none; font-weight: 600">Learn</a>
+<a href="find-help.html" style="color: #4A4A4F; text-decoration: none">Find help</a>
+<a href="organisations.html" style="color: #4A4A4F; text-decoration: none">For organisations</a>
+<a href="get-involved.html" style="color: #4A4A4F; text-decoration: none">Get involved</a>
+</div>
+<div style="display: flex; align-items: center; gap: 18px; font-size: 14px">
+<a class="ss-btn" href="get-involved.html" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; box-sizing: border-box; padding: 0 18px; border-radius: 999px; border: 1.5px solid #EC6419; color: #1D1D1F; text-decoration: none; font-weight: 600; font-size: 15px">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#EC6419" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"></path></svg>
+Support us</a>
+<div role="group" aria-label="Language" style="display: flex; gap: 10px">
+<a href="#" aria-current="true" style="color: #1D1D1F; text-decoration: none; font-weight: 600">EN</a>
+<a href="what-is-stuttering-fr.html" style="color: #6E6E73; text-decoration: none">FR</a>
+<a href="what-is-stuttering-pt.html" style="color: #6E6E73; text-decoration: none">PT</a>
+</div>
+</div>
+</nav>
+</header>
+
+<article aria-labelledby="g-h">
+<header style="padding: 96px 24px 56px">
+<div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px">
+<nav aria-label="Breadcrumb" style="font-size: 15px; color: #6E6E73"><a href="learn.html" style="color: #BF4B0D; text-decoration: none; font-weight: 600">Learn</a> <span aria-hidden="true">›</span> The basics</nav>
+<h1 id="g-h" style="margin: 0; font-size: clamp(42px, 6vw, 76px); line-height: 1.02; font-weight: 700; letter-spacing: -.035em">What is <span style="color: #EC6419">stuttering?</span></h1>
+<p style="margin: 0; font-size: clamp(19px, 2vw, 23px); line-height: 1.5; color: #4A4A4F">Stuttering, also called stammering, is an involuntary disorder that causes interruptions in a person’s speech. It can be characterised by repetitions (g-g-give/wa-wa-wa-want), drawing out of sounds (mmmusic), and abnormal hesitations or pauses before a word, known as blocks (——bags/I——I like bags).</p>
+</div>
+</header>
+
+<section aria-label="Types of disfluency" style="padding: 0 24px 64px">
+<div style="max-width: 800px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px">
+<sc-for list="{{types}}" as="t" hint-placeholder-count="3">
+<div style="background: #17120E; color: #FFFFFF; border-radius: 22px; padding: 26px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 14px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #DCAA25">{{t.name}}</span>
+<span style="font-size: 24px; line-height: 1.2; font-weight: 700; letter-spacing: -.01em; color: #EC6419">{{t.ex}}</span>
+<span style="font-size: 16px; line-height: 1.5; color: rgba(255,255,255,.82)">{{t.d}}</span>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section aria-labelledby="s1-h" style="padding: 0 24px 56px">
+<div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
+<h2 id="s1-h" style="margin: 0; font-size: clamp(28px, 3.2vw, 38px); line-height: 1.12; font-weight: 700; letter-spacing: -.02em">Silent blocks</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">A silent block is probably less easy for listeners to identify than a stutter, as people with this type of speech impediment can more easily create strategies to disguise their disfluency. This might include filling any silences with other words to buy time until they are able to say the word they want, or simply replacing the word with another that carries a similar meaning. Often, people with a speech block will use sounds such as “hmmm” or “uhhh” between words to fill the gap.</p>
+</div>
+</section>
+
+<section aria-labelledby="s2-h" style="padding: 0 24px 56px">
+<div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
+<h2 id="s2-h" style="margin: 0; font-size: clamp(28px, 3.2vw, 38px); line-height: 1.12; font-weight: 700; letter-spacing: -.02em">Beyond a person’s control</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Stuttering is beyond a person’s control, and the frequency of stuttering can vary from word to word, with random periods of fluency. The same person can sound completely fluent on one occasion but stutter on another, depending on the circumstance or environment.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">As well as disrupting speech, severe stuttering can lead to physical symptoms such as eye blinks, looking away, leg shaking, grimaces and the tensing of facial muscles when someone is struggling to get a word out.</p>
+</div>
+</section>
+
+<section aria-labelledby="s3-h" style="padding: 0 24px 56px">
+<div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
+<h2 id="s3-h" style="margin: 0; font-size: clamp(28px, 3.2vw, 38px); line-height: 1.12; font-weight: 700; letter-spacing: -.02em">What stuttering is not</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">It is important to highlight that disfluency is not a disease, an illness, or a mental disability. It also does not reflect a person’s intellectual capacity. In fact, many professionals who stutter have incredibly successful careers.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Some of the most famous people who either stuttered in early childhood or still stutter as adults include Winston Churchill and former US President Joe Biden, actors Emily Blunt, Nicole Kidman, Bruce Willis and Samuel L. Jackson, singer Ed Sheeran, naturalist Charles Darwin, cartoonist Jim Davis, journalist Byron Pitts and sportsman Tiger Woods. Perhaps most famous of all was King George VI of Great Britain. The Oscar-winning film <em>The King’s Speech</em> tells the story of his struggle with a speech impediment.</p>
+</div>
+</section>
+
+<section aria-labelledby="s4-h" style="padding: 0 24px 56px">
+<div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
+<h2 id="s4-h" style="margin: 0; font-size: clamp(28px, 3.2vw, 38px); line-height: 1.12; font-weight: 700; letter-spacing: -.02em">Who it affects</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Stuttering affects over 80 million people worldwide, from all social classes, cultures and ethnic groups. It affects around four times as many men as women, a gender discrepancy that is not fully understood. Women are also more likely to spontaneously grow out of stuttering than men.</p>
+</div>
+</section>
+
+<section aria-labelledby="s5-h" style="padding: 0 24px 56px">
+<div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
+<h2 id="s5-h" style="margin: 0; font-size: clamp(28px, 3.2vw, 38px); line-height: 1.12; font-weight: 700; letter-spacing: -.02em">Causes and support</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">No one really knows the precise causes of this complex disorder. However, researchers believe stuttering to be a neurological condition with a genetic predisposition, as stuttering often runs in families.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Because so little is understood about its causes, there is no specific cure for it and no medication to treat stuttering. A supportive family and speech-language therapy remain the main support options for children and adults who stutter.</p>
+</div>
+</section>
+
+<section aria-labelledby="s6-h" style="padding: 0 24px 56px">
+<div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
+<h2 id="s6-h" style="margin: 0; font-size: clamp(28px, 3.2vw, 38px); line-height: 1.12; font-weight: 700; letter-spacing: -.02em">Poorly understood</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Despite the large number of people affected by speech disorders, little attention is given to the topic and they remain poorly understood by society at large. As a result, people who stutter often face bullying, stigmatisation and discrimination in the classroom, at work, and even at home.</p>
+</div>
+</section>
+
+<section aria-labelledby="why-h" style="padding: 0 24px 72px">
+<div style="max-width: 800px; margin: 0 auto; background: #17120E; color: #FFFFFF; border-radius: 28px; padding: clamp(32px, 5vw, 48px); box-sizing: border-box; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #DCAA25">Why it matters</p>
+<h2 id="why-h" style="margin: 0; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.1; font-weight: 700; letter-spacing: -.02em">Why stuttering <span style="color: #EC6419">matters.</span></h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.65; color: rgba(255,255,255,.88)">The public perception that people who stutter are nervous, anxious, shy or introverted is simply wrong. Just as stuttering affects people of all social, ethnic and economic backgrounds, it also affects people with different personality types. However, people who stutter may avoid social interactions or other speaking situations, and so come across as shy or quiet.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.65; color: rgba(255,255,255,.88)">The inability to communicate effectively can have a significant impact on a person’s mental and emotional well-being and their sense of self-worth. People who stutter can experience a deep feeling of frustration, shame and embarrassment, of not being able to be themselves. This can lead to a fear of speaking in a variety of day-to-day situations, resulting in social anxiety and seclusion. The impact of stuttering on a person’s quality of life can be far more significant than it appears from the outside.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.65; color: rgba(255,255,255,.88)">Most people will rarely disclose their disfluency to others. Instead, they will develop strategies and tricks to mask their stutter in an attempt to avoid bullying and prejudice.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.65; color: rgba(255,255,255,.88)">Changing society’s views and attitudes towards stuttering is important. It means educating the public about communication disorders and replacing stereotypes and misperceptions with facts.</p>
+</div>
+</section>
+
+<section aria-labelledby="clu-h" style="padding: 0 24px 72px">
+<div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
+<h2 id="clu-h" style="margin: 0; font-size: clamp(28px, 3.2vw, 38px); line-height: 1.12; font-weight: 700; letter-spacing: -.02em">Cluttering vs stuttering</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Some people confuse cluttering with stuttering, thus, let’s explain a bit better the difference between the two.</p>
+<h3 style="margin: 12px 0 0; font-size: clamp(22px, 2.6vw, 28px); line-height: 1.2; font-weight: 700; letter-spacing: -.015em">What is cluttering?</h3>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Cluttering is complex and probably one of the most overlooked speech disorders. It affects a person’s ability to speak in a clear and concise way. People who clutter can struggle with various aspects of their speech, including rate, articulation, and language formation, making it hard for listeners to understand everything they are saying. People who clutter can sometimes present symptoms of ADHD, learning disabilities, or language and articulation disorder, which is not the case for people who stutter.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">In addition to attention deficits, people who clutter make excessive breaks in the normal flow of speech as well as an abnormally rapid or irregular speech rate. Because stuttering and cluttering are closely related fluency disorders, the public and professionals alike tend to confuse the two and misdiagnose cluttering as stuttering. A person who clutters can also stutter; however, this is not always the case.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Cluttering is characterised by disorganised speech planning, while those who stutter normally know exactly what they want to say but are temporally unable to do so. Another key difference is that people who stutter normally present repetitions, prolongations, or blocks, while those with cluttering tend to show interjections that work as filler words such as “um” or “uh”, present phrase repetitions, and revisions in their speech. Moreover, most people who clutter do not present secondary behaviour such as physical struggles when speaking.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">To identify cluttering, listen to a person’s non-stuttered speech and identify symptoms such as rapid speaking rate, omitting syllables or words, leaving words unfinished (for example, “forg” instead of “forget”), repeating words and phrases and unusual pauses.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Cluttering symptoms normally appear during preschool years and can persist into adulthood.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Treatment requires highly individualised therapy. Although treatment in adulthood does not guarantee complete recovery, people who clutter should seek a speech therapist as soon as possible in order to work on their communication fluency.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Unlike stuttering, a person who clutters often does not realise they have a speaking disorder until someone brings it to their attention. As a result, speech treatment can be delayed due to a lack of self-awareness.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Just like stuttering, the causes of cluttering are yet unknown.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Below you can find our interview with author Rutger Wilhelm on how he discovered he clutters and his journey with cluttering:</p>
+<a class="ss-card" href="https://www.youtube.com/watch?v=oLO1rH8Qx9U" target="_blank" rel="noopener" aria-label="Watch the interview with Rutger Wilhelm on YouTube" style="position: relative; display: block; aspect-ratio: 16 / 9; border-radius: 24px; overflow: hidden; background: #17120E; text-decoration: none">
+<img src="./assets/ffa9724413c1ee975c20038e2462d18a.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.55) 100%)"></span>
+<span aria-hidden="true" style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 84px; height: 84px; border-radius: 50%; background: #EC6419; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 24px rgba(0,0,0,.35)"><svg width="34" height="34" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"></path></svg></span>
+<span style="position: absolute; left: 24px; bottom: 20px; font-size: 17px; font-weight: 700; color: #FFFFFF">Watch on YouTube ↗</span>
+</a>
+</div>
+</section>
+
+<section aria-label="Keep going" style="padding: 0 24px 120px">
+<div style="max-width: 800px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 14px">
+<a class="ss-btn" href="learn.html" style="background: #EC6419; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 17px; padding: 12px 24px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Back to Learn</a>
+<a class="ss-btn" href="find-help.html" style="border: 1.5px solid #EC6419; color: #1D1D1F; text-decoration: none; font-weight: 600; font-size: 17px; padding: 12px 24px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Find help</a>
+</div>
+</section>
+
+</article>
+
+<footer style="background: #F5F5F7; padding: 64px 24px 40px; font-size: 14px; color: #4A4A4F">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 600; color: #1D1D1F">About</p>
+<a href="about.html" style="color: #4A4A4F; text-decoration: none">Our story</a>
+<a href="about.html" style="color: #4A4A4F; text-decoration: none">Team</a>
+<a href="what-we-do.html" style="color: #4A4A4F; text-decoration: none">What we do</a>
+<a href="about.html" style="color: #4A4A4F; text-decoration: none">Our contribution to SDG 10</a>
+<a href="about.html" style="color: #4A4A4F; text-decoration: none">Partners</a>
+<a href="news.html" style="color: #4A4A4F; text-decoration: none">News</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 600; color: #1D1D1F">Get involved</p>
+<a href="get-involved.html" style="color: #4A4A4F; text-decoration: none">Become a member</a>
+<a href="get-involved.html" style="color: #4A4A4F; text-decoration: none">Volunteer</a>
+<a href="get-involved.html" style="color: #4A4A4F; text-decoration: none">Donate</a>
+<a href="events.html" style="color: #4A4A4F; text-decoration: none">Events</a>
+<a href="stories.html" style="color: #4A4A4F; text-decoration: none">Share your story</a>
+<a href="organisations.html" style="color: #4A4A4F; text-decoration: none">Talks &amp; training</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 600; color: #1D1D1F">Follow us</p>
+<a href="https://www.instagram.com/StutteringSociety" style="color: #4A4A4F; text-decoration: none">Instagram</a>
+<a href="https://www.facebook.com/StutteringSociety" style="color: #4A4A4F; text-decoration: none">Facebook</a>
+<a href="https://www.youtube.com/channel/UCS9cY3d4j2V-m_ojHiKgVaQ" style="color: #4A4A4F; text-decoration: none">YouTube</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 600; color: #1D1D1F">Contact</p>
+<a href="mailto:info@stutteringsociety.com" style="color: #4A4A4F; text-decoration: none">info@stutteringsociety.com</a>
+<address style="font-style: normal; line-height: 1.6; color: #4A4A4F">Stuttering Society ASBL<br>Chaussée d'Alsemberg 897<br>1180 Uccle, Belgium</address>
+</div>
+</div>
+<div style="border-top: 1px solid #D2D2D7; padding-top: 24px; display: flex; flex-wrap: wrap; gap: 12px 28px; justify-content: space-between; font-size: 13px; color: #6E6E73">
+<p style="margin: 0; line-height: 1.6">© 2026 Stuttering Society ASBL · Chaussée d'Alsemberg 897, 1180 Uccle, Belgium · Number RPM: 1026.679.177 · Email: <a href="mailto:info@stutteringsociety.com" style="color: #6E6E73">info@stutteringsociety.com</a></p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 20px">
+<a href="privacy.html" style="color: #4A4A4F; text-decoration: underline">Privacy Policy</a>
+<a href="terms.html" style="color: #4A4A4F; text-decoration: underline">Terms of Use</a>
+<a href="cookies.html" style="color: #4A4A4F; text-decoration: underline">Cookie Policy</a>
+<a href="accessibility.html" style="color: #4A4A4F; text-decoration: underline">Accessibility</a>
+</div>
+</div>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5500}}'>
+class Component extends DCLogic {
+renderVals() {
+return {
+types: [
+{ name: 'Repetitions', ex: 'g-g-give · wa-wa-wa-want', d: 'A sound, syllable or word is repeated.' },
+{ name: 'Prolongations', ex: 'mmmusic', d: 'A sound is drawn out for longer than usual.' },
+{ name: 'Blocks', ex: '——bags · I——I like bags', d: 'Abnormal hesitations or pauses before a word.' }
+]
+};
+}
+}
+</script>
+</body>
+</html>

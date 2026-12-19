@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Stuttering Society — Guide for students</title>
+<script src="./runtime/react.js"></script>
+<script src="./runtime/react-dom.js"></script>
+<script src="./runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#BF4B0D}a:hover{color:#8F380A}
+.ss-link:hover{text-decoration:underline}
+.ss-btn{transition:transform .2s ease}
+.ss-btn:hover{transform:translateY(-1px)}
+.ss-card{transition:transform .2s ease}
+.ss-card:hover{transform:translateY(-3px)}
+@media (max-width: 720px){.ss-nav-links{display:none !important}}
+</style>
+</helmet>
+<div style="font-family: 'Barlow', 'DIN Next', 'Helvetica Neue', sans-serif; color: #1D1D1F; background: #FFFFFF; width: 100%; -webkit-font-smoothing: antialiased">
+
+<header style="border-bottom: 1px solid #E8E8ED; background: #FFFFFF">
+<nav aria-label="Main" style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<a href="index.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #1D1D1F">
+<img src="./assets/14c2399e06f89e138400d6b563feaf4e.png" alt="" style="width: 38px; height: auto; display: block">
+<span style="font-weight: 600; font-size: 17px; letter-spacing: -.01em">Stuttering Society</span>
+</a>
+<div class="ss-nav-links" style="display: flex; align-items: center; gap: 22px; font-size: 15px">
+<a href="about.html" style="color: #4A4A4F; text-decoration: none">About</a>
+<a href="what-we-do.html" style="color: #4A4A4F; text-decoration: none">What we do</a>
+<a href="events.html" style="color: #4A4A4F; text-decoration: none">Events</a>
+<a href="stories.html" style="color: #4A4A4F; text-decoration: none">Stories</a>
+<a href="learn.html" aria-current="page" style="color: #1D1D1F; text-decoration: none; font-weight: 600">Learn</a>
+<a href="find-help.html" style="color: #4A4A4F; text-decoration: none">Find help</a>
+<a href="organisations.html" style="color: #4A4A4F; text-decoration: none">For organisations</a>
+<a href="get-involved.html" style="color: #4A4A4F; text-decoration: none">Get involved</a>
+</div>
+<div style="display: flex; align-items: center; gap: 18px; font-size: 14px">
+<a class="ss-btn" href="get-involved.html" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; box-sizing: border-box; padding: 0 18px; border-radius: 999px; border: 1.5px solid #EC6419; color: #1D1D1F; text-decoration: none; font-weight: 600; font-size: 15px">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#EC6419" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"></path></svg>
+Support us</a>
+<div role="group" aria-label="Language" style="display: flex; gap: 10px">
+<a href="#" aria-current="true" style="color: #1D1D1F; text-decoration: none; font-weight: 600">EN</a>
+<a href="guide-students-fr.html" style="color: #6E6E73; text-decoration: none">FR</a>
+<a href="guide-students-pt.html" style="color: #6E6E73; text-decoration: none">PT</a>
+</div>
+</div>
+</nav>
+</header>
+
+<article aria-labelledby="g-h">
+<header style="padding: 96px 24px 56px">
+<div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px">
+<nav aria-label="Breadcrumb" style="font-size: 15px; color: #6E6E73"><a href="learn.html" style="color: #BF4B0D; text-decoration: none; font-weight: 600">Learn</a> <span aria-hidden="true">›</span> Guides <span aria-hidden="true">›</span> For students</nav>
+<h1 id="g-h" style="margin: 0; font-size: clamp(42px, 6vw, 76px); line-height: 1.02; font-weight: 700; letter-spacing: -.035em">Studying <span style="color: #EC6419">with a stutter.</span></h1>
+<p style="margin: 0; font-size: clamp(19px, 2vw, 23px); line-height: 1.5; color: #4A4A4F">Students who stutter encounter unique challenges in their academic lives, as disfluency can impact social interactions, participation in class, and even academic performance.</p>
+</div>
+</header>
+
+<section aria-label="In short" style="padding: 0 24px 64px">
+<div style="max-width: 800px; margin: 0 auto; background: #17120E; color: #FFFFFF; border-radius: 28px; padding: 36px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #DCAA25">In short</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px 28px">
+<sc-for list="{{short}}" as="k" hint-placeholder-count="4">
+<li style="display: flex; gap: 12px; align-items: flex-start; font-size: 17px; line-height: 1.5; color: rgba(255,255,255,.9)"><span aria-hidden="true" style="flex: 0 0 auto; width: 8px; height: 8px; border-radius: 50%; background: #EC6419; margin-top: 9px"></span>{{k}}</li>
+</sc-for>
+</ul>
+</div>
+</section>
+
+<section aria-labelledby="s1-h" style="padding: 0 24px 56px">
+<div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
+<h2 id="s1-h" style="margin: 0; font-size: clamp(28px, 3.2vw, 38px); line-height: 1.12; font-weight: 700; letter-spacing: -.02em">What students may face</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Tasks such as reading aloud, giving presentations, or simply asking and answering questions can feel overwhelming, often leading to anxiety, embarrassment, or even bullying. As a result, some students might go to great lengths to avoid being noticed—perhaps by sitting at the back of the classroom or giving short, vague answers like “I don’t know” to steer clear of speaking.</p>
+</div>
+</section>
+
+<section aria-labelledby="poster-h" style="padding: 0 24px 64px">
+<div style="max-width: 800px; margin: 0 auto; background: #F5F5F7; border-radius: 28px; padding: 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 32px; align-items: center">
+<a href="./assets/ff4bf605a5956e29b056f7df19a1628a.png" target="_blank" rel="noopener" aria-label="Open the poster full size" style="flex: 0 1 300px; display: block; margin: 0 auto">
+<img src="./assets/ff4bf605a5956e29b056f7df19a1628a.png" alt="Infographic from Stuttering Society titled 'Stuttering: let's talk about it'. It explains what stuttering is (repetitions, prolongations and blocks), what you can do (listen, give them time, be kind, include them, let them speak in their own way), and that people who stutter are as intelligent and capable as anyone else." style="width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: 0 6px 24px rgba(0,0,0,.12)">
+</a>
+<div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #BF4B0D">Poster</p>
+<h2 id="poster-h" style="margin: 0; font-size: clamp(26px, 3vw, 34px); line-height: 1.12; font-weight: 700; letter-spacing: -.02em">Share it with <span style="color: #EC6419">your class.</span></h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #4A4A4F">“Stuttering: let's talk about it” shows classmates and teachers what stuttering is and how to help. Share it with your class, your teachers or your friends.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 4px">
+<a class="ss-btn" href="./assets/ff4bf605a5956e29b056f7df19a1628a.png" download="Stuttering-Society-poster.png" style="background: #EC6419; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 17px; padding: 12px 24px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Download poster</a>
+<a class="ss-link" href="./assets/ff4bf605a5956e29b056f7df19a1628a.png" target="_blank" rel="noopener" style="font-size: 16px; font-weight: 600; text-decoration: none; color: #BF4B0D">Open full size ↗</a>
+</div>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="s2-h" style="padding: 0 24px 56px">
+<div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
+<h2 id="s2-h" style="margin: 0; font-size: clamp(28px, 3.2vw, 38px); line-height: 1.12; font-weight: 700; letter-spacing: -.02em">If you are a student who stutters</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">If you are a student who stutters, don’t let it prevent you from making the most of your education. Proactively seek out the support your school or university offers. Often, teachers and professors may not be aware of your communication challenges, so it’s important to inform them. Don’t hesitate to ask for help and explain how they can better support you in your academic journey.</p>
+</div>
+</section>
+
+<section aria-labelledby="s3-h" style="padding: 0 24px 56px">
+<div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
+<h2 id="s3-h" style="margin: 0; font-size: clamp(28px, 3.2vw, 38px); line-height: 1.12; font-weight: 700; letter-spacing: -.02em">For schools and universities</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">It is crucial for schools and universities to create an environment that supports students who stutter. Educating faculty and staff about speech disorders is a good starting point, but institutions should also consider offering specialized support services, such as speech therapy. While speech therapy may not completely eliminate stuttering, it can help reduce its severity, improve communication skills, and boost self-confidence. Additionally, psychological support can be extremely valuable, considering that students who stutter often face challenging situations that can impact their emotional and psychological well-being.</p>
+</div>
+</section>
+
+<section aria-labelledby="s4-h" style="padding: 0 24px 80px">
+<div style="max-width: 800px; margin: 0 auto; border: 1.5px solid #E8E8ED; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 16px; align-items: flex-start">
+<h2 id="s4-h" style="margin: 0; font-size: 24px; line-height: 1.2; font-weight: 700; letter-spacing: -.015em">Facing discrimination or unfair treatment?</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #3A3A3F">If you are experiencing difficulties at school, such as being discriminated against by a classmate or someone else, or facing unfair treatment because of your stutter, know that you are not alone. Please talk to someone you trust, such as a teacher, a school counsellor or a family member. You can also contact us: we are here to offer support and guidance to the best of our ability. While we cannot control the actions of others, we are dedicated to helping you navigate these challenges as best as we can.</p>
+<a class="ss-btn" href="mailto:info@stutteringsociety.com?subject=Support%20for%20a%20student" style="background: #EC6419; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 17px; padding: 12px 24px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Email info@stutteringsociety.com</a>
+</div>
+</section>
+
+<section aria-labelledby="more-h" style="padding: 80px 24px; background: #F5F5F7">
+<div style="max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
+<h2 id="more-h" style="margin: 0; font-size: 32px; line-height: 1.1; font-weight: 700; letter-spacing: -.02em">Keep going</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px">
+<a class="ss-card" href="stories.html" style="background: #FFFFFF; border-radius: 22px; padding: 26px; text-decoration: none; color: #1D1D1F; display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #BF4B0D">Read</span>
+<span style="font-size: 20px; line-height: 1.25; font-weight: 700">Stories of people who stutter</span>
+<span style="font-size: 15px; color: #6E6E73">Real voices, all ages</span>
+</a>
+<a class="ss-card" href="find-help.html#whatsapp" style="background: #FFFFFF; border-radius: 22px; padding: 26px; text-decoration: none; color: #1D1D1F; display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #BF4B0D">Connect</span>
+<span style="font-size: 20px; line-height: 1.25; font-weight: 700">Join our WhatsApp group</span>
+<span style="font-size: 15px; color: #6E6E73">Meet others who stutter</span>
+</a>
+<a class="ss-card" href="learn.html" style="background: #FFFFFF; border-radius: 22px; padding: 26px; text-decoration: none; color: #1D1D1F; display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #BF4B0D">Learn</span>
+<span style="font-size: 20px; line-height: 1.25; font-weight: 700">What is stuttering?</span>
+<span style="font-size: 15px; color: #6E6E73">The basics, without the myths</span>
+</a>
+</div>
+</div>
+</section>
+</article>
+
+<footer style="background: #F5F5F7; padding: 64px 24px 40px; font-size: 14px; color: #4A4A4F">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 600; color: #1D1D1F">About</p>
+<a href="about.html" style="color: #4A4A4F; text-decoration: none">Our story</a>
+<a href="about.html" style="color: #4A4A4F; text-decoration: none">Team</a>
+<a href="what-we-do.html" style="color: #4A4A4F; text-decoration: none">What we do</a>
+<a href="about.html" style="color: #4A4A4F; text-decoration: none">Our contribution to SDG 10</a>
+<a href="about.html" style="color: #4A4A4F; text-decoration: none">Partners</a>
+<a href="news.html" style="color: #4A4A4F; text-decoration: none">News</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 600; color: #1D1D1F">Get involved</p>
+<a href="get-involved.html" style="color: #4A4A4F; text-decoration: none">Become a member</a>
+<a href="get-involved.html" style="color: #4A4A4F; text-decoration: none">Volunteer</a>
+<a href="get-involved.html" style="color: #4A4A4F; text-decoration: none">Donate</a>
+<a href="events.html" style="color: #4A4A4F; text-decoration: none">Events</a>
+<a href="stories.html" style="color: #4A4A4F; text-decoration: none">Share your story</a>
+<a href="organisations.html" style="color: #4A4A4F; text-decoration: none">Talks &amp; training</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 600; color: #1D1D1F">Follow us</p>
+<a href="https://www.instagram.com/StutteringSociety" style="color: #4A4A4F; text-decoration: none">Instagram</a>
+<a href="https://www.facebook.com/StutteringSociety" style="color: #4A4A4F; text-decoration: none">Facebook</a>
+<a href="https://www.youtube.com/channel/UCS9cY3d4j2V-m_ojHiKgVaQ" style="color: #4A4A4F; text-decoration: none">YouTube</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 600; color: #1D1D1F">Contact</p>
+<a href="mailto:info@stutteringsociety.com" style="color: #4A4A4F; text-decoration: none">info@stutteringsociety.com</a>
+<address style="font-style: normal; line-height: 1.6; color: #4A4A4F">Stuttering Society ASBL<br>Chaussée d'Alsemberg 897<br>1180 Uccle, Belgium</address>
+</div>
+</div>
+<div style="border-top: 1px solid #D2D2D7; padding-top: 24px; display: flex; flex-wrap: wrap; gap: 12px 28px; justify-content: space-between; font-size: 13px; color: #6E6E73">
+<p style="margin: 0; line-height: 1.6">© 2026 Stuttering Society ASBL · Chaussée d'Alsemberg 897, 1180 Uccle, Belgium · Number RPM: 1026.679.177 · Email: <a href="mailto:info@stutteringsociety.com" style="color: #6E6E73">info@stutteringsociety.com</a></p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 20px">
+<a href="privacy.html" style="color: #4A4A4F; text-decoration: underline">Privacy Policy</a>
+<a href="terms.html" style="color: #4A4A4F; text-decoration: underline">Terms of Use</a>
+<a href="cookies.html" style="color: #4A4A4F; text-decoration: underline">Cookie Policy</a>
+<a href="accessibility.html" style="color: #4A4A4F; text-decoration: underline">Accessibility</a>
+</div>
+</div>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3900}}'>
+class Component extends DCLogic {
+renderVals() {
+return {
+short: [
+'Stuttering can affect social life, class participation and grades.',
+'Reading aloud and presenting can be especially hard.',
+'Tell your teachers: they may not know.',
+'Schools and universities should offer specialised support.'
+]
+};
+}
+}
+</script>
+</body>
+</html>

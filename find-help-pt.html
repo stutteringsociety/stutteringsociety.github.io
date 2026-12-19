@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Stuttering Society — Encontrar ajuda</title>
+<script src="./runtime/react.js"></script>
+<script src="./runtime/react-dom.js"></script>
+<script src="./runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#BF4B0D}a:hover{color:#8F380A}
+.ss-link:hover{text-decoration:underline}
+.ss-btn{transition:transform .2s ease}
+.ss-btn:hover{transform:translateY(-1px)}
+.ss-card{transition:transform .2s ease}
+.ss-card:hover{transform:translateY(-3px)}
+.ss-field{border:1.5px solid #D2D2D7;border-radius:14px;padding:10px 14px;font:inherit;font-size:17px;color:#1D1D1F;background:#FFFFFF;min-height:48px;box-sizing:border-box;width:100%}
+.ss-field:focus{outline:2px solid #EC6419;outline-offset:1px;border-color:#EC6419}
+.ss-pin{transition:transform .15s ease}
+.ss-pin:hover{transform:translate(-50%,-50%) scale(1.5) !important}
+.ss-row:hover{background:#F5F5F7}
+@media (max-width: 720px){.ss-nav-links{display:none !important}}
+</style>
+</helmet>
+<div style="font-family: 'Barlow', 'DIN Next', 'Helvetica Neue', sans-serif; color: #1D1D1F; background: #FFFFFF; width: 100%; -webkit-font-smoothing: antialiased">
+
+<header style="border-bottom: 1px solid #E8E8ED; background: #FFFFFF">
+<nav aria-label="Principal" style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<a href="index-pt.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #1D1D1F">
+<img src="./assets/14c2399e06f89e138400d6b563feaf4e.png" alt="" style="width: 38px; height: auto; display: block">
+<span style="font-weight: 600; font-size: 17px; letter-spacing: -.01em">Stuttering Society</span>
+</a>
+<div class="ss-nav-links" style="display: flex; align-items: center; gap: 22px; font-size: 15px">
+<a href="about-pt.html" style="color: #4A4A4F; text-decoration: none">Sobre</a>
+<a href="what-we-do-pt.html" style="color: #4A4A4F; text-decoration: none">O que fazemos</a>
+<a href="events-pt.html" style="color: #4A4A4F; text-decoration: none">Eventos</a>
+<a href="stories-pt.html" style="color: #4A4A4F; text-decoration: none">Histórias</a>
+<a href="learn-pt.html" style="color: #4A4A4F; text-decoration: none">Aprender</a>
+<a href="find-help-pt.html" aria-current="page" style="color: #1D1D1F; text-decoration: none; font-weight: 600">Encontrar ajuda</a>
+<a href="organisations-pt.html" style="color: #4A4A4F; text-decoration: none">Para organizações</a>
+<a href="get-involved-pt.html" style="color: #4A4A4F; text-decoration: none">Participe</a>
+</div>
+<div style="display: flex; align-items: center; gap: 18px; font-size: 14px">
+<a class="ss-btn" href="get-involved-pt.html" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; box-sizing: border-box; padding: 0 18px; border-radius: 999px; border: 1.5px solid #EC6419; color: #1D1D1F; text-decoration: none; font-weight: 600; font-size: 15px">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#EC6419" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"></path></svg>
+Apoie</a>
+<div role="group" aria-label="Idioma" style="display: flex; gap: 10px">
+<a href="find-help.html" style="color: #6E6E73; text-decoration: none">EN</a>
+<a href="find-help-fr.html" style="color: #6E6E73; text-decoration: none">FR</a>
+<a href="#" aria-current="true" style="color: #1D1D1F; text-decoration: none; font-weight: 600">PT</a>
+</div>
+</div>
+</nav>
+</header>
+
+<section aria-labelledby="help-h" style="padding: 110px 24px 72px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div style="max-width: 980px; margin: 0 auto; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 20px">
+<p style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #BF4B0D">Encontrar ajuda</p>
+<h1 id="help-h" style="margin: 0; font-size: clamp(42px, 6.4vw, 84px); line-height: 1.02; font-weight: 700; letter-spacing: -.035em">O apoio certo, <span style="color: #EC6419">mais perto do que você imagina.</span></h1>
+<p style="margin: 0; font-size: clamp(19px, 2vw, 23px); line-height: 1.45; color: #4A4A4F; max-width: 680px">Profissionais especializados, associações de gagueira no mundo todo e pessoas que entendem você, prontos quando você estiver.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px">
+<a class="ss-card" href="#directory" style="background: #F5F5F7; border-radius: 24px; padding: 30px; text-decoration: none; color: #1D1D1F; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 24px; font-weight: 700; letter-spacing: -.01em">Encontre um profissional</span>
+<span style="font-size: 16px; line-height: 1.5; color: #4A4A4F">Fonoaudiólogos especializados em gagueira.</span>
+<span style="margin-top: 6px; font-size: 16px; font-weight: 600; color: #BF4B0D">Ver o diretório →</span>
+</a>
+<a class="ss-card" href="#map" style="background: #F5F5F7; border-radius: 24px; padding: 30px; text-decoration: none; color: #1D1D1F; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 24px; font-weight: 700; letter-spacing: -.01em">Encontre uma associação</span>
+<span style="font-size: 16px; line-height: 1.5; color: #4A4A4F">Associações e comunidades de gagueira no seu país.</span>
+<span style="margin-top: 6px; font-size: 16px; font-weight: 600; color: #BF4B0D">Explorar o mapa-múndi →</span>
+</a>
+<a id="whatsapp" class="ss-card" href="https://chat.whatsapp.com/KIIAHNG7xus6zZ5wBTh8Mk?s=sh&amp;p=i&amp;iam=2" target="_blank" rel="noopener noreferrer" style="background: #FCE9DD; border-radius: 24px; padding: 30px; text-decoration: none; color: #1D1D1F; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 24px; font-weight: 700; letter-spacing: -.01em">Entre no nosso grupo de WhatsApp</span>
+<span style="font-size: 16px; line-height: 1.5; color: #4A4A4F">Um espaço acolhedor para conhecer outras pessoas que gaguejam, além de famílias e pessoas queridas.</span>
+<span style="margin-top: 6px; font-size: 16px; font-weight: 600; color: #8F380A">Entrar no grupo →</span>
+</a>
+<a class="ss-card" href="get-involved-pt.html#help-form" style="background: #17120E; border-radius: 24px; padding: 30px; text-decoration: none; color: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 24px; font-weight: 700; letter-spacing: -.01em">Apoio entre pares</span>
+<span style="font-size: 16px; line-height: 1.5; color: rgba(255,255,255,.78)">Estamos formando uma equipe de voluntários que gaguejam, para que qualquer pessoa possa conversar com alguém que entende. Você gostaria de ser um deles?</span>
+<span style="margin-top: 6px; font-size: 16px; font-weight: 600; color: #DCAA25">Seja voluntário(a) de apoio entre pares →</span>
+</a>
+</div>
+</div>
+</section>
+
+<section id="directory" aria-labelledby="dir-h" style="padding: 120px 24px; background: #F5F5F7">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+<p style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #BF4B0D">Diretório</p>
+<h2 id="dir-h" style="margin: 0; font-size: clamp(34px, 4.6vw, 58px); line-height: 1.05; font-weight: 700; letter-spacing: -.03em">Profissionais que <span style="color: #EC6419">conhecem a gagueira.</span></h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.55; color: #4A4A4F">Todos os profissionais que listamos são especializados em gagueira e conhecidos por nós pessoalmente.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px">
+<div style="background: #FFFFFF; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 16px">
+<span style="font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #BF4B0D">Em desenvolvimento</span>
+<span style="font-size: 26px; line-height: 1.15; font-weight: 700; letter-spacing: -.02em">Estamos construindo um diretório de especialistas.</span>
+<span style="font-size: 17px; line-height: 1.55; color: #4A4A4F">Estamos construindo um especialista de cada vez. Cada profissional só entra na lista com o seu próprio consentimento, para que cada nome seja alguém que conhecemos e em quem confiamos.</span>
+<span style="font-size: 17px; line-height: 1.55; color: #4A4A4F">Conhece um(a) fonoaudiólogo(a) especializado(a) em gagueira? Conte-nos e entraremos em contato.</span>
+<a class="ss-link" href="#recommend-form" style="font-size: 16px; font-weight: 600; text-decoration: none; color: #BF4B0D">Recomende um especialista →</a>
+</div>
+<a class="ss-card" href="#map" style="background: #FCE9DD; border-radius: 24px; padding: 32px; text-decoration: none; color: #1D1D1F; display: flex; flex-direction: column; gap: 16px">
+<span style="font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #8F380A">Enquanto isso</span>
+<span style="font-size: 26px; line-height: 1.15; font-weight: 700; letter-spacing: -.02em">Comece pela sua associação nacional.</span>
+<span style="font-size: 17px; line-height: 1.55; color: #4A4A4F">Muitas associações de gagueira podem indicar terapeutas especializados no seu país e no seu idioma. Encontre a sua no mapa abaixo.</span>
+<span style="margin-top: auto; font-size: 16px; font-weight: 600; color: #8F380A">Explorar o mapa-múndi →</span>
+</a>
+</div>
+<div style="background: #17120E; color: #FFFFFF; border-radius: 24px; padding: 32px 36px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 6px; max-width: 680px">
+<span style="font-size: 24px; font-weight: 700">Você é fonoaudiólogo(a) e especializado(a) em gagueira?</span>
+<span style="font-size: 16px; line-height: 1.5; color: rgba(255,255,255,.78)">Adoraríamos ouvir você. Entre em contato se quiser aparecer no diretório e ajudar pessoas que gaguejam, e pais, a encontrar o apoio certo.</span>
+</div>
+<a class="ss-btn" href="#directory-form" style="background: #EC6419; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 19px; padding: 14px 28px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Entrar em contato</a>
+</div>
+</div>
+</section>
+
+<section id="map" aria-labelledby="map-h" style="padding: 120px 24px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+<p style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #BF4B0D">No mundo todo</p>
+<h2 id="map-h" style="margin: 0; font-size: clamp(34px, 4.6vw, 58px); line-height: 1.05; font-weight: 700; letter-spacing: -.03em">Você faz parte de <span style="color: #EC6419">uma comunidade global.</span></h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.55; color: #4A4A4F">Associações e grupos de apoio à gagueira em mais de 50 países. Escolha um país no mapa ou pesquise.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch">
+<div style="flex: 999 1 640px; min-width: 0; background: #F5F5F7; border-radius: 28px; padding: 24px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center">
+<div style="position: relative; width: 100%; aspect-ratio: 1000 / 394">
+<img src="./assets/e2e90d32e72970d05145c636741723bc.svg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
+<sc-for list="{{pins}}" as="pn" hint-placeholder-count="40">
+<button type="button" class="ss-pin" aria-label="{{pn.label}}" aria-pressed="{{pn.pressed}}" onClick="{{pn.pick}}" style="position: absolute; left: {{pn.x}}; top: {{pn.y}}; transform: translate(-50%, -50%); width: {{pn.size}}; height: {{pn.size}}; border-radius: 50%; border: 2px solid #FFFFFF; background: {{pn.color}}; padding: 0; cursor: pointer; box-shadow: 0 1px 4px rgba(0,0,0,.25); z-index: {{pn.z}}"></button>
+</sc-for>
+</div>
+</div>
+<aside aria-label="Associações por país" style="flex: 1 1 340px; border: 1.5px solid #E8E8ED; border-radius: 28px; padding: 22px; box-sizing: border-box; display: flex; flex-direction: column; gap: 14px; max-height: 560px">
+<label for="m-search" style="font-size: 14px; font-weight: 600; color: #4A4A4F">Pesquisar um país</label>
+<input id="m-search" class="ss-field" type="search" placeholder="ex.: Bélgica" value="{{q}}" onChange="{{onSearch}}">
+<sc-if value="{{hasSel}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 12px; overflow: auto">
+<button type="button" onClick="{{clearSel}}" style="align-self: flex-start; border: 0; background: transparent; padding: 4px 0; cursor: pointer; font: inherit; font-size: 15px; font-weight: 600; color: #BF4B0D">← Todos os países</button>
+<h3 style="margin: 0; font-size: 28px; font-weight: 700; letter-spacing: -.02em">{{sel.name}}</h3>
+<sc-for list="{{sel.orgs}}" as="o" hint-placeholder-count="2">
+<a href="{{o.url}}" target="_blank" rel="noopener" style="display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border-radius: 16px; background: #F5F5F7; text-decoration: none; color: #1D1D1F">
+<span style="font-size: 17px; line-height: 1.3; font-weight: 700">{{o.name}} <span style="color: #BF4B0D">↗</span></span>
+<span style="font-size: 13px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: #6E6E73">{{o.type}}</span>
+</a>
+</sc-for>
+</div>
+</sc-if>
+<sc-if value="{{noSel}}" hint-placeholder-val="{{ true }}">
+<ul style="list-style: none; margin: 0; padding: 0; overflow: auto; display: flex; flex-direction: column">
+<sc-for list="{{countryList}}" as="c" hint-placeholder-count="10">
+<li><button type="button" class="ss-row" onClick="{{c.pick}}" style="width: 100%; border: 0; background: transparent; cursor: pointer; font: inherit; display: flex; justify-content: space-between; align-items: center; padding: 12px 10px; border-radius: 12px; min-height: 44px; text-align: left">
+<span style="font-size: 17px; font-weight: 600; color: #1D1D1F">{{c.name}}</span>
+<span style="font-size: 14px; color: #6E6E73">{{c.count}}</span>
+</button></li>
+</sc-for>
+</ul>
+</sc-if>
+</aside>
+</div>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #6E6E73">Com base no panorama mundial compilado pela <a href="https://www.stamily.org/" style="color: #BF4B0D">Stamily</a>. Falta algo ou está desatualizado? <a href="mailto:info@stutteringsociety.com" style="color: #BF4B0D">Avise-nos</a>.</p>
+</div>
+</section>
+
+<section aria-label="Atenção" style="padding: 0 24px 100px">
+<p style="max-width: 1200px; margin: 0 auto; box-sizing: border-box; background: #F5F5F7; border-radius: 20px; padding: 22px 26px; font-size: 16px; line-height: 1.55; color: #4A4A4F">A Stuttering Society oferece informação e apoio entre pares, não terapia nem aconselhamento médico. Os profissionais do diretório são independentes; verifique as qualificações deles para a sua situação.</p>
+</section>
+
+<section id="recommend-form" aria-labelledby="rc-h" style="padding: 0 24px 140px">
+<div style="max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="text-align: center; display: flex; flex-direction: column; gap: 14px; align-items: center">
+<p style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #BF4B0D">Recomende um especialista</p>
+<h2 id="rc-h" style="margin: 0; font-size: clamp(32px, 4.2vw, 52px); line-height: 1.06; font-weight: 700; letter-spacing: -.03em">Conhece um especialista <span style="color: #EC6419">que devemos conhecer?</span></h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.5; color: #4A4A4F; max-width: 600px">Conte-nos sobre um fonoaudiólogo ou outro profissional que ajudou você. Entramos em contato com ele primeiro e só o listamos com o seu próprio consentimento.</p>
+</div>
+<form aria-label="Recomende um especialista" action="https://submitkit.dev/api/f/cmxref8ia0009spjtpnh4cil2" method="post" style="background: #F5F5F7; border-radius: 28px; padding: clamp(24px, 4vw, 40px); box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px">
+<input type="text" name="_honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0"><input type="hidden" name="page_language" value="Português"><input type="hidden" name="form_type" value="Recommend a specialist">
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="rc-spec" style="font-size: 15px; font-weight: 600">Nome do especialista</label><input id="rc-spec" name="specialist_name" class="ss-field" type="text" required></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="rc-prof" style="font-size: 15px; font-weight: 600">Profissão ou especialidade</label><input id="rc-prof" name="profession" class="ss-field" type="text"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="rc-loc" style="font-size: 15px; font-weight: 600">País e cidade</label><input id="rc-loc" name="location" class="ss-field" type="text"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="rc-web" style="font-size: 15px; font-weight: 600">Site ou contato (opcional)</label><input id="rc-web" name="specialist_contact" class="ss-field" type="text"></div>
+<div style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px"><label for="rc-why" style="font-size: 15px; font-weight: 600">Por que você o recomenda?</label><textarea id="rc-why" name="message" class="ss-field" rows="5" required placeholder="Poucas linhas bastam." style="min-height: 140px; resize: vertical"></textarea></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="rc-you" style="font-size: 15px; font-weight: 600">Seu nome</label><input id="rc-you" name="name" class="ss-field" type="text" autocomplete="name" required></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="rc-em" style="font-size: 15px; font-weight: 600">Seu e-mail</label><input id="rc-em" name="email" class="ss-field" type="email" autocomplete="email" required></div>
+<label style="grid-column: 1 / -1; display: flex; gap: 12px; align-items: flex-start; font-size: 15px; line-height: 1.45; color: #4A4A4F; cursor: pointer"><input type="checkbox" name="consent" value="Yes" required style="width: 22px; height: 22px; margin: 1px 0 0; accent-color: #EC6419; flex: 0 0 auto"><span>Concordo que a Stuttering Society ASBL use estes dados para dar seguimento à minha recomendação, conforme descrito na <a href="privacy-pt.html" style="color: #BF4B0D">política de privacidade</a>. Entendo que o especialista é contatado antes de ser listado.</span></label>
+<button type="submit" class="ss-btn" style="grid-column: 1 / -1; justify-self: start; border: 0; cursor: pointer; background: #EC6419; color: #FFFFFF; font: inherit; font-weight: 700; font-size: 19px; padding: 0 32px; border-radius: 999px; min-height: 52px">Enviar minha mensagem</button>
+<p style="grid-column: 1 / -1; margin: 0; font-size: 14px; line-height: 1.5; color: #6E6E73">Sua mensagem é enviada com segurança à nossa equipe. O formulário não funciona? Escreva para <a href="mailto:info@stutteringsociety.com" style="color: #BF4B0D; font-weight: 600">info@stutteringsociety.com</a></p>
+</form>
+</div>
+</section>
+<section id="directory-form" aria-labelledby="dr-h" style="padding: 0 24px 140px">
+<div style="max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="text-align: center; display: flex; flex-direction: column; gap: 14px; align-items: center">
+<p style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #BF4B0D">Entre no diretório</p>
+<h2 id="dr-h" style="margin: 0; font-size: clamp(32px, 4.2vw, 52px); line-height: 1.06; font-weight: 700; letter-spacing: -.03em">Você é especialista <span style="color: #EC6419">em gagueira?</span></h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.5; color: #4A4A4F; max-width: 600px">Conte-nos sobre o seu trabalho. Responderemos a você antes de publicar qualquer coisa, e você só é listado(a) com o seu próprio consentimento.</p>
+</div>
+<form aria-label="Entre no diretório" action="https://submitkit.dev/api/f/cmxref8ia0009spjtpnh4cil2" method="post" style="background: #F5F5F7; border-radius: 28px; padding: clamp(24px, 4vw, 40px); box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px">
+<input type="text" name="_honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0"><input type="hidden" name="page_language" value="Português"><input type="hidden" name="form_type" value="Join the directory">
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="dr-name" style="font-size: 15px; font-weight: 600">Seu nome</label><input id="dr-name" name="name" class="ss-field" type="text" autocomplete="name" required></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="dr-em" style="font-size: 15px; font-weight: 600">E-mail</label><input id="dr-em" name="email" class="ss-field" type="email" autocomplete="email" required></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="dr-prof" style="font-size: 15px; font-weight: 600">Profissão ou especialidade</label><input id="dr-prof" name="profession" class="ss-field" type="text" required></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="dr-loc" style="font-size: 15px; font-weight: 600">País e cidade</label><input id="dr-loc" name="location" class="ss-field" type="text"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="dr-web" style="font-size: 15px; font-weight: 600">Site (opcional)</label><input id="dr-web" name="website" class="ss-field" type="url" autocomplete="url"></div>
+<div style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px"><label for="dr-msg" style="font-size: 15px; font-weight: 600">Seu trabalho e como você ajuda pessoas que gaguejam</label><textarea id="dr-msg" name="message" class="ss-field" rows="5" required placeholder="Poucas linhas sobre a sua prática, os idiomas e onde você atua." style="min-height: 140px; resize: vertical"></textarea></div>
+<label style="grid-column: 1 / -1; display: flex; gap: 12px; align-items: flex-start; font-size: 15px; line-height: 1.45; color: #4A4A4F; cursor: pointer"><input type="checkbox" name="consent" value="Yes" required style="width: 22px; height: 22px; margin: 1px 0 0; accent-color: #EC6419; flex: 0 0 auto"><span>Concordo que a Stuttering Society ASBL use estes dados para me responder, conforme descrito na <a href="privacy-pt.html" style="color: #BF4B0D">política de privacidade</a>. Entendo que só sou listado(a) com o meu próprio consentimento.</span></label>
+<button type="submit" class="ss-btn" style="grid-column: 1 / -1; justify-self: start; border: 0; cursor: pointer; background: #EC6419; color: #FFFFFF; font: inherit; font-weight: 700; font-size: 19px; padding: 0 32px; border-radius: 999px; min-height: 52px">Enviar minha mensagem</button>
+<p style="grid-column: 1 / -1; margin: 0; font-size: 14px; line-height: 1.5; color: #6E6E73">Sua mensagem é enviada com segurança à nossa equipe. O formulário não funciona? Escreva para <a href="mailto:info@stutteringsociety.com" style="color: #BF4B0D; font-weight: 600">info@stutteringsociety.com</a></p>
+</form>
+</div>
+</section>
+<footer style="background: #F5F5F7; padding: 64px 24px 40px; font-size: 14px; color: #4A4A4F">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 600; color: #1D1D1F">Sobre</p>
+<a href="about-pt.html" style="color: #4A4A4F; text-decoration: none">Nossa história</a>
+<a href="about-pt.html" style="color: #4A4A4F; text-decoration: none">Equipe</a>
+<a href="what-we-do-pt.html" style="color: #4A4A4F; text-decoration: none">O que fazemos</a>
+<a href="about-pt.html" style="color: #4A4A4F; text-decoration: none">Nossa contribuição para o ODS 10</a>
+<a href="about-pt.html" style="color: #4A4A4F; text-decoration: none">Parceiros</a>
+<a href="news-pt.html" style="color: #4A4A4F; text-decoration: none">Notícias</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 600; color: #1D1D1F">Participe</p>
+<a href="get-involved-pt.html" style="color: #4A4A4F; text-decoration: none">Torne-se membro</a>
+<a href="get-involved-pt.html" style="color: #4A4A4F; text-decoration: none">Seja voluntário</a>
+<a href="get-involved-pt.html" style="color: #4A4A4F; text-decoration: none">Doe</a>
+<a href="events-pt.html" style="color: #4A4A4F; text-decoration: none">Eventos</a>
+<a href="stories-pt.html" style="color: #4A4A4F; text-decoration: none">Compartilhe sua história</a>
+<a href="organisations-pt.html" style="color: #4A4A4F; text-decoration: none">Palestras e treinamentos</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 600; color: #1D1D1F">Siga-nos</p>
+<a href="https://www.instagram.com/StutteringSociety" style="color: #4A4A4F; text-decoration: none">Instagram</a>
+<a href="https://www.facebook.com/StutteringSociety" style="color: #4A4A4F; text-decoration: none">Facebook</a>
+<a href="https://www.youtube.com/channel/UCS9cY3d4j2V-m_ojHiKgVaQ" style="color: #4A4A4F; text-decoration: none">YouTube</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 600; color: #1D1D1F">Contato</p>
+<a href="mailto:info@stutteringsociety.com" style="color: #4A4A4F; text-decoration: none">info@stutteringsociety.com</a>
+<address style="font-style: normal; line-height: 1.6; color: #4A4A4F">Stuttering Society ASBL<br>Chaussée d'Alsemberg 897<br>1180 Uccle, Bélgica</address>
+</div>
+</div>
+<div style="border-top: 1px solid #D2D2D7; padding-top: 24px; display: flex; flex-wrap: wrap; gap: 12px 28px; justify-content: space-between; font-size: 13px; color: #6E6E73">
+<p style="margin: 0; line-height: 1.6">© 2026 Stuttering Society ASBL · Chaussée d'Alsemberg 897, 1180 Uccle, Bélgica · Nº RPM: 1026.679.177 · E-mail: <a href="mailto:info@stutteringsociety.com" style="color: #6E6E73">info@stutteringsociety.com</a></p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 20px">
+<a href="privacy-pt.html" style="color: #4A4A4F; text-decoration: underline">Política de Privacidade</a>
+<a href="terms-pt.html" style="color: #4A4A4F; text-decoration: underline">Termos de Uso</a>
+<a href="cookies-pt.html" style="color: #4A4A4F; text-decoration: underline">Política de Cookies</a>
+<a href="accessibility-pt.html" style="color: #4A4A4F; text-decoration: underline">Acessibilidade</a>
+</div>
+</div>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5700}}'>
+class Component extends DCLogic {
+renderVals() {
+const A = 'Associação', C = 'Comunidade';
+const data = [
+['Argentina', -34.6, -58.4, [['Argentinian Stuttering Association', A, 'https://www.aat.org.ar/']]],
+['Austrália', -33.9, 151.2, [['Australian Speak Easy Association', A, 'https://www.speakeasy.org.au/'], ['Australian Stuttering Association', A, 'https://www.stutta.org/'], ['Australian Stuttering Association for the Young', A, 'https://www.sayaustralia.org.au/']]],
+['Áustria', 48.2, 16.4, [['Austrian Stuttering Association', A, 'http://www.oesis.at/']]],
+['Bélgica', 50.85, 4.35, [['Belgian Stuttering Association (neerlandês)', A, 'https://www.belgische-stottervereniging.be/'], ['APB Belgique (francês)', A, 'https://www.begayer.be/'], ['BEST vzw', C, 'http://www.vzwbest.be/'], ['Stuttering Society', C, 'https://www.stutteringsociety.com/']]],
+['Botsuana', -24.6, 25.9, [['Botswana Stuttering Association', A, 'https://www.facebook.com/botswanastutteringassociation/']]],
+['Brasil', -23.5, -46.6, [['ABRA Gagueira', A, 'https://www.abragagueira.org.br/']]],
+['Bulgária', 42.7, 23.3, [['Bulgarian Stuttering Association', A, 'http://zaekvane.org/']]],
+['Camarões', 3.9, 11.5, [['Speak Clear Association of Cameroon', A, 'http://www.isastutter.org/cameroon/']]],
+['Canadá', 45.4, -75.7, [['Canadian Stuttering Association', A, 'https://www.stutter.ca/'], ['Association bégaiement communication', A, 'https://abcbegaiement.com/'], ['Newfoundland and Labrador Stuttering Association', A, 'http://www.nlstuttering.ca/'], ['Some Stutter, Luh!', C, 'https://somestutterluh.ca/']]],
+['Colômbia', 4.7, -74.1, [['Colombian Stuttering Foundation', C, 'https://www.facebook.com/liberatuhablacol/']]],
+['Croácia', 45.8, 16.0, [['Horizonti glasa', A, 'https://www.facebook.com/profile.php?id=61578577421318']]],
+['Dinamarca', 55.7, 12.6, [['Danish Stuttering Association', A, 'http://www.stammeforeningen.dk/']]],
+['Equador', -0.2, -78.5, [['Tartamudez Ecuador', C, 'https://www.facebook.com/tartamudezecuador/']]],
+['Estônia', 59.4, 24.7, [['Estonian Stuttering Association', A, 'https://www.kogelus.ee/']]],
+['Finlândia', 60.2, 24.9, [['Finnish Stuttering Association', A, 'https://www.ankytys.fi/']]],
+['França', 48.9, 2.35, [['Association Parole Bégaiement', A, 'https://www.begaiement.org/']]],
+['Alemanha', 52.5, 13.4, [['German Stuttering Association', A, 'https://www.bvss.de/']]],
+['Gana', 5.6, -0.2, [['Ghana Stammering Association', A, 'https://www.istammergh.org/']]],
+['Hong Kong', 22.3, 114.2, [['Hong Kong Stuttering Support Group', C, 'https://www.facebook.com/stuttering.hk/']]],
+['Hungria', 47.5, 19.0, [['Hungarian association of people who stutter and clutter', A, 'https://www.facebook.com/beszeljegyesulet']]],
+['Islândia', 64.1, -21.9, [['Icelandic Stuttering Association', A, 'https://www.stam.is/']]],
+['Índia', 28.6, 77.2, [['Indian Stammering Association', A, 'https://www.stammer.in/']]],
+['Indonésia', -6.2, 106.8, [['Indonesian Stuttering Community', C, 'https://www.instagram.com/indonesianstutter.id/']]],
+['Irã', 35.7, 51.4, [['Iranian Stuttering Association', A, 'https://loknat.org/']]],
+['Irlanda', 53.3, -6.3, [['Irish Stammering Association', A, 'https://www.stammeringireland.ie/'], ['Stuttering Awareness Mental Wellbeing Ireland', C, 'http://www.stutteringawarenessmentalwellbeing.ie/']]],
+['Israel', 32.1, 34.8, [['Israeli Stuttering Association', A, 'https://ambi.org.il/']]],
+['Itália', 41.9, 12.5, [['Italian Stuttering Association', A, 'http://www.balbuzie.it/']]],
+['Japão', 35.7, 139.7, [['Japan Stuttering Genyukai Association', A, 'https://www.zengenren.org/'], ['Stuttering Change the World', A, 'https://www.npo-scw.org/'], ['Japan Society of Stuttering and Other Fluency Disorders', A, 'https://www.jssfd.org/en/index.html']]],
+['Lituânia', 54.7, 25.3, [['Lithuanian Stuttering Problem Club', C, 'https://mikciojimas.wordpress.com']]],
+['Malta', 35.9, 14.5, [['Stuttering Association of Malta', A, 'https://www.facebook.com/stutteringassociationofmalta']]],
+['Marrocos', 34.0, -6.8, [['Moroccan Stuttering Association', A, 'https://www.facebook.com/AMBegaiement/']]],
+['Nepal', 27.7, 85.3, [['Nepal Stutters’ Association', A, 'https://sanepal.wordpress.com/']]],
+['Países Baixos', 52.4, 4.9, [['Dutch Stuttering Association (Demosthenes)', A, 'https://www.demosthenes.nl/'], ['StotterFonds', A, 'https://www.stotteren.nl/']]],
+['Nigéria', 9.1, 7.5, [['Stuttering Association of Nigeria', A, 'http://www.isastutter.org/nigeria/index.htm']]],
+['Noruega', 59.9, 10.75, [['Norwegian Stuttering Association', A, 'https://www.stamming.no/']]],
+['Paraguai', -25.3, -57.6, [['Paraguayan Stuttering Association', A, 'https://www.facebook.com/tartamudosparaguay/']]],
+['Peru', -12.0, -77.0, [['Speak Free', C, 'https://www.facebook.com/hablalibrettm/'], ['My Speech My Time', C, 'https://www.facebook.com/MiHablaMiTiempo/']]],
+['Polônia', 52.2, 21.0, [['Polish Virtual Support Group', C, 'https://www.facebook.com/profile.php?id=61574032892712']]],
+['Portugal', 38.7, -9.1, [['Portuguese Stuttering Association', A, 'https://www.gaguez-apg.com/']]],
+['Rússia', 55.75, 37.6, [['Russian Stuttering Association', A, 'http://www.stuttering.ru/']]],
+['Senegal', 14.7, -17.4, [['Senegalese Stuttering Association', A, 'https://www.facebook.com/groups/apbsenegal/']]],
+['Eslovênia', 46.05, 14.5, [['Society for the assistance of persons with speech disorders', C, 'http://www.drustvo-vilko-mazi.si/']]],
+['África do Sul', -26.2, 28.0, [['Speak Easy South Africa', C, 'http://www.speakeasy.org.za/']]],
+['Espanha', 40.4, -3.7, [['Spanish Stuttering Association', A, 'https://www.fundacionttm.org/'], ['Catalan Stuttering Association', A, 'https://www.atcat.org/']]],
+['Suécia', 59.3, 18.1, [['Swedish Stammering Association', A, 'http://www.stamning.se/']]],
+['Suíça', 46.9, 7.4, [['Swiss Stuttering Association', A, 'https://www.versta.ch/']]],
+['Taiwan', 25.0, 121.5, [['Taiwan Stuttering Association', A, 'https://www.facebook.com/TaiwanStutteringAssociation']]],
+['Togo', 6.1, 1.2, [['Togo Stuttering Association', A, 'https://assoajeb.wordpress.com/']]],
+['Turquia', 41.0, 29.0, [['Turkish Stuttering Association (Kekemeler Derneği)', A, 'https://kekemelerdernegi.com/']]],
+['Emirados Árabes Unidos', 24.5, 54.4, [['UAE Stuttering Association', A, 'https://stutter.ae/']]],
+['Reino Unido', 51.5, -0.1, [['STAMMA (British Stammering Association)', A, 'https://www.stamma.org/'], ['Scottish Stammering Network', C, 'https://www.scottishstammeringnetwork.org/'], ['Stammerers Through University Consultancy', C, 'https://www.stuc-uk.org/'], ['NHS Stammering Network', C, 'https://nhsstammeringnetwork.uk/']]],
+['Estados Unidos', 38.9, -77.0, [['National Stuttering Association', A, 'https://www.westutter.org/'], ['SAY: The Stuttering Association for the Young', A, 'https://www.say.org/'], ['FRIENDS: National Association of Young People Who Stutter', C, 'https://www.friendswhostutter.org/'], ['CampSAY', C, 'https://www.campsay.org/'], ['Camp More', C, 'https://www.campmorenw.com/'], ['Stuttering Foundation', A, 'https://www.stutteringhelp.org/'], ['Nolan Stuttering Foundation', A, 'https://nolansf.org/'], ['American Institute for Stuttering', A, 'https://www.stutteringtreatment.org/']]],
+];
+const online = ['Online e internacional', null, null, [['International Stuttering Association', A, 'https://www.isastutter.org/'], ['Stamily', A, 'https://www.stamily.org/'], ['World Stuttering Network', C, 'http://www.worldstutteringnetwork.net/'], ['Stutter Social', C, 'https://www.stuttersocial.com/'], ['Stutter Block Party', C, 'https://stutterblockparty.org/'], ['International Fluency Association', A, 'https://www.theifa.org/'], ['World Stuttering & Cluttering Organization', A, 'https://www.thewsco.org/'], ['50 Million Voices', C, 'https://www.50millionvoices.org/'], ['Did I Stutter?', C, 'https://www.didistutter.org/'], ['StutteringCommons', C, 'https://www.stutteringcommons.org/'], ['StutterTalk', C, 'http://www.stuttertalk.com/']]];
+const all = [online].concat(data);
+const st = this.state || {};
+const sel = st.sel || null;
+const q = st.q || '';
+const pick = (n) => () => this.setState({ sel: n });
+const find = all.find((d) => d[0] === sel);
+const ql = q.trim().toLowerCase();
+return {
+q: q,
+onSearch: (e) => this.setState({ q: e.target.value, sel: null }),
+clearSel: () => this.setState({ sel: null }),
+hasSel: !!find,
+noSel: !find,
+sel: find ? { name: find[0], orgs: find[3].map((o) => ({ name: o[0], type: o[1], url: o[2] })) } : { name: '', orgs: [] },
+countryList: all.filter((d) => !ql || d[0].toLowerCase().indexOf(ql) >= 0).map((d) => ({ name: d[0], count: d[3].length + (d[3].length === 1 ? ' organisation' : ' organisations'), pick: pick(d[0]) })),
+pins: data.map((d) => ({
+label: d[0] + ': ' + d[3].length + (d[3].length === 1 ? ' organisation' : ' organisations'),
+x: ((d[2] + 180) / 360 * 100).toFixed(2) + '%',
+y: ((84 - d[1]) / 142 * 100).toFixed(2) + '%',
+pressed: d[0] === sel ? 'true' : 'false',
+color: d[0] === sel ? '#1D1D1F' : '#EC6419',
+size: d[0] === sel ? '22px' : '14px',
+z: d[0] === sel ? '3' : '1',
+pick: pick(d[0])
+})),
+listings: []
+};
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Stuttering Society — Aprender</title>
+<script src="./runtime/react.js"></script>
+<script src="./runtime/react-dom.js"></script>
+<script src="./runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#BF4B0D}a:hover{color:#8F380A}
+.ss-link:hover{text-decoration:underline}
+.ss-btn{transition:transform .2s ease}
+.ss-btn:hover{transform:translateY(-1px)}
+.ss-card{transition:transform .2s ease}
+.ss-card:hover{transform:translateY(-3px)}
+@media (max-width: 720px){.ss-nav-links{display:none !important}}
+</style>
+</helmet>
+<div style="font-family: 'Barlow', 'DIN Next', 'Helvetica Neue', sans-serif; color: #1D1D1F; background: #FFFFFF; width: 100%; -webkit-font-smoothing: antialiased">
+
+<header style="border-bottom: 1px solid #E8E8ED; background: #FFFFFF">
+<nav aria-label="Principal" style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<a href="index-pt.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #1D1D1F">
+<img src="./assets/14c2399e06f89e138400d6b563feaf4e.png" alt="" style="width: 38px; height: auto; display: block">
+<span style="font-weight: 600; font-size: 17px; letter-spacing: -.01em">Stuttering Society</span>
+</a>
+<div class="ss-nav-links" style="display: flex; align-items: center; gap: 22px; font-size: 15px">
+<a href="about-pt.html" style="color: #4A4A4F; text-decoration: none">Sobre</a>
+<a href="what-we-do-pt.html" style="color: #4A4A4F; text-decoration: none">O que fazemos</a>
+<a href="events-pt.html" style="color: #4A4A4F; text-decoration: none">Eventos</a>
+<a href="stories-pt.html" style="color: #4A4A4F; text-decoration: none">Histórias</a>
+<a href="learn-pt.html" aria-current="page" style="color: #1D1D1F; text-decoration: none; font-weight: 600">Aprender</a>
+<a href="find-help-pt.html" style="color: #4A4A4F; text-decoration: none">Encontrar ajuda</a>
+<a href="organisations-pt.html" style="color: #4A4A4F; text-decoration: none">Para organizações</a>
+<a href="get-involved-pt.html" style="color: #4A4A4F; text-decoration: none">Participe</a>
+</div>
+<div style="display: flex; align-items: center; gap: 18px; font-size: 14px">
+<a class="ss-btn" href="get-involved-pt.html" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; box-sizing: border-box; padding: 0 18px; border-radius: 999px; border: 1.5px solid #EC6419; color: #1D1D1F; text-decoration: none; font-weight: 600; font-size: 15px">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#EC6419" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"></path></svg>
+Apoie</a>
+<div role="group" aria-label="Idioma" style="display: flex; gap: 10px">
+<a href="learn.html" style="color: #6E6E73; text-decoration: none">EN</a>
+<a href="learn-fr.html" style="color: #6E6E73; text-decoration: none">FR</a>
+<a href="#" aria-current="true" style="color: #1D1D1F; text-decoration: none; font-weight: 600">PT</a>
+</div>
+</div>
+</nav>
+</header>
+
+<section aria-labelledby="learn-h" style="padding: 110px 24px 80px">
+<div style="max-width: 980px; margin: 0 auto; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 20px">
+<p style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #BF4B0D">Aprender</p>
+<h1 id="learn-h" style="margin: 0; font-size: clamp(42px, 6.4vw, 84px); line-height: 1.02; font-weight: 700; letter-spacing: -.035em">Entenda a gagueira. <span style="color: #EC6419">Mude a conversa.</span></h1>
+<p style="margin: 0; font-size: clamp(19px, 2vw, 23px); line-height: 1.45; color: #4A4A4F; max-width: 680px">Fatos claros, guias práticos e perspectivas de especialistas, para pessoas que gaguejam e para todos ao redor.</p>
+<nav aria-label="Nesta página" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 8px">
+<a href="#basics" style="font-size: 16px; font-weight: 600; padding: 10px 18px; border-radius: 999px; background: #F5F5F7; color: #1D1D1F; text-decoration: none">O básico</a>
+<a href="#guides" style="font-size: 16px; font-weight: 600; padding: 10px 18px; border-radius: 999px; background: #F5F5F7; color: #1D1D1F; text-decoration: none">Guias</a>
+<a href="#downloads" style="font-size: 16px; font-weight: 600; padding: 10px 18px; border-radius: 999px; background: #F5F5F7; color: #1D1D1F; text-decoration: none">Cartazes</a>
+<a href="#experts" style="font-size: 16px; font-weight: 600; padding: 10px 18px; border-radius: 999px; background: #F5F5F7; color: #1D1D1F; text-decoration: none">Pergunte aos especialistas</a>
+<a href="#books" style="font-size: 16px; font-weight: 600; padding: 10px 18px; border-radius: 999px; background: #F5F5F7; color: #1D1D1F; text-decoration: none">Livros</a>
+</nav>
+</div>
+</section>
+
+<section id="basics" aria-labelledby="basics-h" style="padding: 0 24px 120px">
+<div style="max-width: 1200px; margin: 0 auto; background: #17120E; color: #FFFFFF; border-radius: 32px; padding: clamp(40px, 6vw, 72px); box-sizing: border-box; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-end; justify-content: space-between">
+<div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #DCAA25">O básico</p>
+<h2 id="basics-h" style="margin: 0; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.06; font-weight: 700; letter-spacing: -.03em">O que é <span style="color: #EC6419">gagueira?</span></h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.6; color: rgba(255,255,255,.82)">A gagueira é um transtorno involuntário que causa interrupções na fala de uma pessoa. Pode se caracterizar por repetições (pa-pa-papai / qu-qu-quero), prolongamento de sons (mmmúsica) e hesitações ou pausas anormais antes de uma palavra, conhecidas como bloqueios (——bolsa / eu——eu gosto de bolsas).</p>
+</div>
+<a class="ss-btn" href="what-is-stuttering-pt.html" style="display: inline-flex; align-items: center; gap: 10px; border: 1.5px solid rgba(255,255,255,.35); color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 17px; padding: 12px 22px; border-radius: 999px; min-height: 44px; box-sizing: border-box">Saiba mais <span aria-hidden="true">→</span></a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px">
+<sc-for list="{{facts}}" as="f" hint-placeholder-count="4">
+<div style="background: #241C16; border-radius: 22px; padding: 26px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 30px; line-height: 1.05; font-weight: 700; letter-spacing: -.02em; color: #DCAA25">{{f.big}}</span>
+<span style="font-size: 16px; line-height: 1.5; color: rgba(255,255,255,.8)">{{f.text}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section id="guides" aria-labelledby="guides-h" style="padding: 0 24px 140px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="text-align: center; display: flex; flex-direction: column; gap: 14px; align-items: center">
+<p style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #BF4B0D">Guias</p>
+<h2 id="guides-h" style="margin: 0; font-size: clamp(34px, 4.6vw, 58px); line-height: 1.05; font-weight: 700; letter-spacing: -.03em">Conselhos para <span style="color: #EC6419">a sua situação.</span></h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px">
+<sc-for list="{{guides}}" as="g" hint-placeholder-count="5">
+<sc-if value="{{g.ready}}" hint-placeholder-val="{{ true }}">
+<a class="ss-card" href="{{g.href}}" style="background: #F5F5F7; border-radius: 24px; padding: 30px 26px; text-decoration: none; color: #1D1D1F; display: flex; flex-direction: column; gap: 12px; min-height: 220px; box-sizing: border-box">
+<span style="font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #BF4B0D">Para</span>
+<span style="font-size: 26px; line-height: 1.1; font-weight: 700; letter-spacing: -.02em">{{g.who}}</span>
+<span style="font-size: 16px; line-height: 1.5; color: #4A4A4F">{{g.line}}</span>
+<span style="margin-top: auto; font-size: 16px; font-weight: 600; color: #BF4B0D">{{g.cta}} →</span>
+</a>
+</sc-if>
+<sc-if value="{{g.soon}}" hint-placeholder-val="{{ false }}">
+<div style="border: 1.5px dashed #D2D2D7; border-radius: 24px; padding: 30px 26px; color: #1D1D1F; display: flex; flex-direction: column; gap: 12px; min-height: 220px; box-sizing: border-box">
+<span style="font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #6E6E73">Para</span>
+<span style="font-size: 26px; line-height: 1.1; font-weight: 700; letter-spacing: -.02em; color: #4A4A4F">{{g.who}}</span>
+<span style="font-size: 16px; line-height: 1.5; color: #6E6E73">{{g.line}}</span>
+<span style="margin-top: auto; align-self: flex-start; font-size: 12px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; padding: 5px 10px; border-radius: 999px; background: #FCE9DD; color: #8F380A">Em desenvolvimento</span>
+</div>
+</sc-if>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section id="downloads" aria-labelledby="downloads-h" style="padding: 0 24px 140px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="text-align: center; display: flex; flex-direction: column; gap: 14px; align-items: center">
+<p style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #BF4B0D">Downloads</p>
+<h2 id="downloads-h" style="margin: 0; font-size: clamp(34px, 4.6vw, 58px); line-height: 1.05; font-weight: 700; letter-spacing: -.03em">Cartazes <span style="color: #EC6419">para compartilhar.</span></h2>
+</div>
+<article style="max-width: 900px; width: 100%; margin: 0 auto; box-sizing: border-box; background: #F5F5F7; border-radius: 28px; padding: 32px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center">
+<a href="./assets/44aec2c112839c1a17581bb5dc7ae489.png" target="_blank" rel="noopener" aria-label="Abrir o cartaz para crianças em idade escolar em tamanho real" style="flex: 0 1 240px; display: block; margin: 0 auto">
+<img src="./assets/44aec2c112839c1a17581bb5dc7ae489.png" alt="Cartaz ilustrado da Stuttering Society intitulado &quot;Gagueira: vamos falar sobre isso! Algumas pessoas gaguejam. E está tudo bem!&quot; Crianças em desenho animado mostram como é o som da gagueira (repetir, prolongar sons, travar) e o que fazer: escutar, dar tempo, ser gentil, incluir e deixar a pessoa falar do seu jeito." style="width: 100%; height: auto; display: block; border-radius: 16px; box-shadow: 0 6px 24px rgba(0,0,0,.12)">
+</a>
+<div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #BF4B0D">Para crianças em idade escolar</p>
+<h3 style="margin: 0; font-size: 28px; line-height: 1.12; font-weight: 700; letter-spacing: -.02em">Algumas pessoas gaguejam. E tudo bem.</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #4A4A4F">Um cartaz ilustrado e amigável que mostra às crianças como é o som da gagueira, como ser um bom ouvinte e o que fazer se alguém sofrer bullying. Feito para salas de aula e corredores de escolas.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; margin-top: 4px">
+<a class="ss-btn" href="./assets/44aec2c112839c1a17581bb5dc7ae489.png" download="Stuttering-Society-cartaz-criancas.png" style="background: #EC6419; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 17px; padding: 12px 24px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Baixar cartaz</a>
+<a class="ss-link" href="guide-teachers-pt.html" style="font-size: 16px; font-weight: 600; text-decoration: none; color: #BF4B0D">Guia para professores →</a>
+</div>
+</div>
+</article>
+<article style="max-width: 900px; width: 100%; margin: 0 auto; box-sizing: border-box; background: #F5F5F7; border-radius: 28px; padding: 32px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center">
+<a href="./assets/832b18a0b618343ff031732a1cfd1265.jpg" target="_blank" rel="noopener" aria-label="Abrir o cartaz em tamanho real" style="flex: 0 1 240px; display: block; margin: 0 auto">
+<img src="./assets/832b18a0b618343ff031732a1cfd1265.jpg" alt="Infográfico da Stuttering Society intitulado &quot;Gagueira: vamos falar sobre isso!&quot;. Explica o que é a gagueira (repetições, prolongamentos e bloqueios), o que você pode fazer (ouvir, dar tempo, ser gentil, incluir, deixar a pessoa falar do seu jeito) e que pessoas que gaguejam são tão inteligentes e capazes quanto qualquer outra." style="width: 100%; height: auto; display: block; border-radius: 16px; box-shadow: 0 6px 24px rgba(0,0,0,.12)">
+</a>
+<div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #BF4B0D">Para adolescentes e jovens adultos</p>
+<h3 style="margin: 0; font-size: 28px; line-height: 1.12; font-weight: 700; letter-spacing: -.02em">Gagueira: vamos conversar sobre isso</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #4A4A4F">O que é a gagueira, o que você pode fazer para ajudar e por que o bullying nunca é aceitável. Feito para salas de aula e murais.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; margin-top: 4px">
+<a class="ss-btn" href="./assets/832b18a0b618343ff031732a1cfd1265.jpg" download="Stuttering-Society-cartaz-gagueira.jpg" style="background: #EC6419; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 17px; padding: 12px 24px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Baixar cartaz</a>
+<a class="ss-link" href="guide-students-pt.html" style="font-size: 16px; font-weight: 600; text-decoration: none; color: #BF4B0D">Guia para estudantes →</a>
+</div>
+</div>
+</article>
+</div>
+</section>
+
+<section id="experts" aria-labelledby="experts-h" style="padding: 140px 24px; background: #F5F5F7">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 680px">
+<p style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #BF4B0D">Pergunte aos especialistas</p>
+<h2 id="experts-h" style="margin: 0; font-size: clamp(34px, 4.6vw, 58px); line-height: 1.05; font-weight: 700; letter-spacing: -.03em">Pesquisadores e terapeutas, <span style="color: #EC6419">em conversa.</span></h2>
+</div>
+<p style="margin: 0; font-size: 17px; line-height: 1.5; color: #4A4A4F; max-width: 380px">Está procurando um terapeuta? <a href="find-help-pt.html" style="color: #BF4B0D; font-weight: 600">Pesquisar no diretório →</a></p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 20px">
+<sc-for list="{{experts}}" as="e" hint-placeholder-count="6">
+<a class="ss-card" href="{{e.url}}" target="_blank" rel="noopener" style="background: #FFFFFF; border-radius: 24px; overflow: hidden; text-decoration: none; color: #1D1D1F; display: flex; flex-direction: column">
+<div style="aspect-ratio: 16 / 9; background: {{e.tone}}; position: relative; display: flex; align-items: center; justify-content: center; overflow: hidden">
+<span aria-hidden="true" style="color: #FFFFFF; font-size: 44px; font-weight: 700; letter-spacing: .02em; opacity: .9">{{e.initials}}</span>
+<img src="{{e.thumb}}" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
+<span aria-hidden="true" style="position: absolute; right: 12px; bottom: 12px; width: 42px; height: 42px; border-radius: 50%; background: rgba(255,255,255,.95); display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 8px rgba(0,0,0,.2)"><svg width="18" height="18" viewBox="0 0 24 24" fill="#EC6419" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"></path></svg></span>
+</div>
+<span style="padding: 22px 26px 26px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 20px; font-weight: 700; letter-spacing: -.01em">{{e.name}}</span>
+<span style="font-size: 14px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #BF4B0D">{{e.role}}</span>
+<span style="font-size: 16px; line-height: 1.5; color: #4A4A4F">{{e.topic}}</span>
+<span style="font-size: 14px; color: #6E6E73; margin-top: 4px">Assistir à entrevista ↗</span>
+</span>
+</a>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section id="books" aria-labelledby="books-h" style="padding: 140px 24px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div style="text-align: center; display: flex; flex-direction: column; gap: 14px; align-items: center">
+<p style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #BF4B0D">Livros e leituras</p>
+<h2 id="books-h" style="margin: 0; font-size: clamp(34px, 4.6vw, 58px); line-height: 1.05; font-weight: 700; letter-spacing: -.03em">Palavras que valem <span style="color: #EC6419">o seu tempo.</span></h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.5; color: #4A4A4F; max-width: 620px">Muitos deles foram escritos por pessoas que gaguejam.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 24px">
+<sc-for list="{{books}}" as="b" hint-placeholder-count="7">
+<a class="ss-card" href="{{b.url}}" style="text-decoration: none; color: #1D1D1F; display: flex; flex-direction: column; gap: 12px">
+<span style="height: 290px; border-radius: 16px; background: #F5F5F7; padding: 22px; box-sizing: border-box; display: flex; align-items: center; justify-content: center"><img src="{{b.cover}}" alt="Capa de {{b.title}}" style="max-width: 100%; max-height: 100%; object-fit: contain; display: block; border-radius: 3px; box-shadow: 0 8px 22px rgba(0,0,0,.18)"></span>
+<span style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 17px; line-height: 1.3; font-weight: 700">{{b.title}}</span>
+<span style="font-size: 15px; color: #6E6E73">{{b.author}}</span>
+<sc-if value="{{b.free}}" hint-placeholder-val="{{ false }}"><span style="align-self: flex-start; margin-top: 4px; font-size: 12px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; background: #EC6419; color: #FFFFFF">Online e gratuitos</span></sc-if>
+</span>
+</a>
+</sc-for>
+</div>
+<p style="margin: 0; text-align: center; font-size: 15px; color: #6E6E73">Não recebemos comissão por nenhum desses títulos. Conhece um livro que devemos incluir? <a href="mailto:info@stutteringsociety.com" style="color: #BF4B0D">Conte-nos</a>.</p>
+</div>
+</section>
+
+<section aria-labelledby="more-h" style="padding: 0 24px 140px">
+<div style="max-width: 1200px; margin: 0 auto; background: #F5F5F7; border-radius: 32px; padding: clamp(36px, 5vw, 56px); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px">
+<div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 12px">
+<h2 id="more-h" style="margin: 0; font-size: 32px; line-height: 1.1; font-weight: 700; letter-spacing: -.02em">Vá mais fundo</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #4A4A4F">Sites de informação confiáveis e centros de pesquisa do mundo todo.</p>
+</div>
+<ul style="flex: 2 1 520px; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px">
+<sc-for list="{{links}}" as="l" hint-placeholder-count="6">
+<li><a href="{{l.url}}" style="display: flex; flex-direction: column; gap: 2px; background: #FFFFFF; border-radius: 16px; padding: 16px 18px; text-decoration: none; color: #1D1D1F"><span style="font-size: 17px; font-weight: 700">{{l.t}} <span style="color: #BF4B0D">↗</span></span><span style="font-size: 14px; color: #6E6E73">{{l.d}}</span></a></li>
+</sc-for>
+</ul>
+</div>
+</section>
+
+<footer style="background: #F5F5F7; padding: 64px 24px 40px; font-size: 14px; color: #4A4A4F">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 600; color: #1D1D1F">Sobre</p>
+<a href="about-pt.html" style="color: #4A4A4F; text-decoration: none">Nossa história</a>
+<a href="about-pt.html" style="color: #4A4A4F; text-decoration: none">Equipe</a>
+<a href="what-we-do-pt.html" style="color: #4A4A4F; text-decoration: none">O que fazemos</a>
+<a href="about-pt.html" style="color: #4A4A4F; text-decoration: none">Nossa contribuição para o ODS 10</a>
+<a href="about-pt.html" style="color: #4A4A4F; text-decoration: none">Parceiros</a>
+<a href="news-pt.html" style="color: #4A4A4F; text-decoration: none">Notícias</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 600; color: #1D1D1F">Participe</p>
+<a href="get-involved-pt.html" style="color: #4A4A4F; text-decoration: none">Torne-se membro</a>
+<a href="get-involved-pt.html" style="color: #4A4A4F; text-decoration: none">Seja voluntário</a>
+<a href="get-involved-pt.html" style="color: #4A4A4F; text-decoration: none">Doe</a>
+<a href="events-pt.html" style="color: #4A4A4F; text-decoration: none">Eventos</a>
+<a href="stories-pt.html" style="color: #4A4A4F; text-decoration: none">Compartilhe sua história</a>
+<a href="organisations-pt.html" style="color: #4A4A4F; text-decoration: none">Palestras e treinamentos</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 600; color: #1D1D1F">Siga-nos</p>
+<a href="https://www.instagram.com/StutteringSociety" style="color: #4A4A4F; text-decoration: none">Instagram</a>
+<a href="https://www.facebook.com/StutteringSociety" style="color: #4A4A4F; text-decoration: none">Facebook</a>
+<a href="https://www.youtube.com/channel/UCS9cY3d4j2V-m_ojHiKgVaQ" style="color: #4A4A4F; text-decoration: none">YouTube</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 600; color: #1D1D1F">Contato</p>
+<a href="mailto:info@stutteringsociety.com" style="color: #4A4A4F; text-decoration: none">info@stutteringsociety.com</a>
+<address style="font-style: normal; line-height: 1.6; color: #4A4A4F">Stuttering Society ASBL<br>Chaussée d'Alsemberg 897<br>1180 Uccle, Bélgica</address>
+</div>
+</div>
+<div style="border-top: 1px solid #D2D2D7; padding-top: 24px; display: flex; flex-wrap: wrap; gap: 12px 28px; justify-content: space-between; font-size: 13px; color: #6E6E73">
+<p style="margin: 0; line-height: 1.6">© 2026 Stuttering Society ASBL · Chaussée d'Alsemberg 897, 1180 Uccle, Bélgica · Nº RPM: 1026.679.177 · E-mail: <a href="mailto:info@stutteringsociety.com" style="color: #6E6E73">info@stutteringsociety.com</a></p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 20px">
+<a href="privacy-pt.html" style="color: #4A4A4F; text-decoration: underline">Política de Privacidade</a>
+<a href="terms-pt.html" style="color: #4A4A4F; text-decoration: underline">Termos de Uso</a>
+<a href="cookies-pt.html" style="color: #4A4A4F; text-decoration: underline">Política de Cookies</a>
+<a href="accessibility-pt.html" style="color: #4A4A4F; text-decoration: underline">Acessibilidade</a>
+</div>
+</div>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5200}}'>
+class Component extends DCLogic {
+renderVals() {
+return {
+facts: [
+{ big: 'Mais de 80 milhões', text: 'A gagueira afeta pessoas de todas as classes sociais, culturas e grupos étnicos.' },
+{ big: 'Mais comum em homens', text: 'Cerca de quatro vezes mais homens do que mulheres gaguejam. As mulheres têm mais chances de superar a gagueira, e ninguém sabe totalmente por quê.' },
+{ big: 'Não é causada por ansiedade', text: 'A gagueira não é causada por ansiedade, nervosismo ou timidez, embora o estresse possa dificultá-la.' },
+{ big: 'Igualmente capazes', text: 'Pessoas que gaguejam são tão capazes e inteligentes quanto todas as outras.' }
+],
+guides: [
+{ who: 'Pais', line: 'Quando o seu filho começa a gaguejar: o que ajuda e quando procurar apoio.', href: 'guide-parents-pt.html', ready: true, soon: false, cta: 'Leia o guia' },
+{ who: 'Empregadores', line: 'Entrevistas e locais de trabalho inclusivos. Além de treinamento para a sua equipe.', href: 'organisations-pt.html', ready: true, soon: false, cta: 'Veja a nossa oferta' },
+{ who: 'Profissionais que gaguejam', line: 'Entrevistas, contar ao empregador e construir a carreira com gagueira.', href: 'guide-professionals-pt.html', ready: true, soon: false, cta: 'Leia o guia' },
+{ who: 'Estudantes que gaguejam', line: 'Aulas, provas, apresentações e vida no campus.', href: 'guide-students-pt.html', ready: true, soon: false, cta: 'Leia o guia' },
+{ who: 'Professores', line: 'Como apoiar um aluno ou estudante que gagueja, do ensino fundamental à universidade.', href: 'guide-teachers-pt.html', ready: true, soon: false, cta: 'Leia o guia' }
+],
+experts: [
+{ initials: 'EN', tone: '#3B2A1F', name: 'Dra. Eliane Nicola Gomes', role: 'Fonoaudióloga', topic: 'Tratamento, como os pais podem ajudar e a importância da aceitação.', date: '', thumb: './assets/393119534d1aeaca8e9fc8ef71604696.jpg', url: 'https://www.youtube.com/watch?v=econQuTWT9M' },
+{ initials: 'TC', tone: '#5A3F22', name: 'Dra. Tatiana Cavalcanti', role: 'Fonoaudióloga · Doutora em psicolinguística', topic: 'O que é a gagueira, mitos e verdades, e o tratamento.', date: '', thumb: './assets/39b895c3a27e3b66fceba1df723a6442.jpg', url: 'https://www.youtube.com/watch?v=Z_qjzeUcqTY' },
+{ initials: 'LA', tone: '#33302C', name: 'Dra. Lívia Amstalden Mendes', role: 'Fonoaudióloga · PUC Campinas e UNICAMP', topic: 'O papel dos pais, mitos e desafios da gagueira infantil, com conselhos práticos.', date: '', thumb: './assets/59cc86c78ed735ec42425d4bfd7f5e6c.jpg', url: 'https://www.youtube.com/watch?v=66-1lFJ8x8Y' },
+{ initials: 'LV', tone: '#4A3426', name: 'Liliam Viléla', role: 'Fonoaudióloga', topic: 'Gagueira em crianças e adultos, e a melhor forma de lidar com a disfluência.', date: '', thumb: './assets/9060ce2d7ae856fde975c1f187fee8cd.jpg', url: 'https://www.youtube.com/watch?v=f9338wBw5nY' },
+{ initials: 'PM', tone: '#2E2A2A', name: 'Paula Moura', role: 'Fonoaudióloga', topic: 'Gagueira, tratamento, mitos e verdades.', date: '', thumb: './assets/a88f98a98c98548f60f78b2bf877cd5c.jpg', url: 'https://www.youtube.com/watch?v=NSzhOdC7AIo' },
+{ initials: 'DB', tone: '#2E2A2A', name: 'Denis Batista', role: 'Fonoaudiólogo', topic: 'Os desafios da disfluência, os tratamentos e a sua história de superação.', date: '', thumb: './assets/cd46506abc1b28c88e5ce797875ac0ec.jpg', url: 'https://www.youtube.com/watch?v=2E_HZsui_Qg' },
+{ initials: 'CP', tone: '#4A3426', name: 'Cristina Dias e Patrícia Camardella', role: 'Fonoaudiólogas', topic: 'A gagueira e o livro infantil "Marvin e as Palavras".', date: '', thumb: './assets/eb8b3b38cba3930b5fbf7578af75f7af.jpg', url: 'https://www.youtube.com/watch?v=m2N_gIZnoRI' },
+{ initials: 'RD', tone: '#3B2A1F', name: 'Renata Donadeli', role: 'Fonoaudióloga', topic: 'Conselhos para pais e adultos que gaguejam e a hora certa de começar o tratamento.', date: '', thumb: './assets/98ff265f81a99ce88a69dd95df0a3e20.jpg', url: 'https://www.youtube.com/watch?v=Vim52COO_AM' },
+{ initials: 'RD', tone: '#33291E', name: 'Renata Donadeli', role: 'Fonoaudióloga', topic: 'Como identificar a gagueira infantil e quando começar o tratamento.', date: '', thumb: './assets/3a5482a52e9f197bd1479b886e196002.jpg', url: 'https://www.youtube.com/watch?v=NmVOq-ibzwQ' }
+],
+books: [
+{ title: 'Marvin e as Palavras: Uma Aventura Inesquecível', short: 'Marvin e as Palavras', cover: './assets/6bcfc21687c0a4e7549c2414839a3426.png', author: 'Cristina Dias e Patrícia Camardella', tone: '#EC6419', free: false, url: 'https://www.marvinesuaturma.com.br/' },
+{ title: 'A Cidade do Amor em Dobro', short: 'A Cidade do Amor em Dobro', cover: './assets/cce3c724f0ae1b93cfb35ffb14f3623f.png', author: 'Raquel Cesário', tone: '#4A3426', free: false, url: 'https://www.amazon.com.br/cidade-amor-dobro-Raquel-Ces%C3%A1rio/dp/658985100X' },
+{ title: 'Life on Delay: Making Peace with a Stutter', short: 'Life on Delay', cover: './assets/f89fb7e3dc2f3195492ee7bd591fed5d.jpg', author: 'John Hendrickson', tone: '#BF4B0D', free: false, url: 'https://www.amazon.com/Life-Delay-Making-Peace-Stutter/dp/0593319133' },
+{ title: 'Stuttering: From Shame and Anxiety to Confident Authenticity', short: 'From Shame to Authenticity', cover: './assets/cada7d0fab0474b4ad137c9ddb988b9a.jpg', author: 'Hanan Hurwitz', tone: '#4A3426', free: false, url: 'https://www.amazon.com/Stuttering-Shame-Anxiety-Confident-Authenticity/dp/B0D7CWZRB5' },
+{ title: '1000 Answers: What Everyone Should Know About Stuttering', short: '1000 Answers', cover: './assets/57cc70804f4bdac1816144dea31781fd.jpg', author: 'David Alpuche', tone: '#8A6A1C', free: false, url: 'https://www.amazon.com/1000-Answers-Everyone-Should-Stuttering/dp/B0DQBRZSXS' },
+{ title: 'I Talk Like a River', short: 'Talk Like a River', cover: './assets/27879efc55dc389dcacacb7e4721be91.jpg', author: 'Jordan Scott and Sydney Smith', tone: '#2E5A6B', free: false, url: 'https://www.amazon.com/Talk-Like-River-Jordan-Scott/dp/0823445593' },
+{ title: 'Stuttering is Cool: A Guide to Stuttering in a Fast-Talking World', short: 'Stuttering is Cool', cover: './assets/c88f1420953049a110b39a66f7480217.jpg', author: 'Daniele Rossi', tone: '#17120E', free: false, url: 'https://www.amazon.com/Stuttering-is-Cool/dp/099216320X' },
+{ title: 'Stuttering Commons Handbook', short: 'Stuttering Commons Handbook', cover: './assets/0884ed2b8bdad08a81d097219131035b.jpg', author: 'Several authors', tone: '#5A3F22', free: true, url: 'https://www.stutteringcommons.org/handbook' },
+{ title: 'Beyond the Fear of Stuttering: My Journey to Self-Acceptance and Freedom', short: 'Beyond the Fear of Stuttering', cover: './assets/96caca6afdecece6767cd52cfa8fc11b.jpg', author: 'Mary Wood', tone: '#7A3A12', free: false, url: 'https://www.amazon.com/Beyond-Fear-Stuttering-Journey-Self-Acceptance/dp/B09WLGHL2Q' }
+],
+links: [
+{ t: 'Did I Stutter?', d: 'Site de informação', url: 'https://www.didistutter.org/' },
+{ t: 'Stuttering Home Page', d: 'Site de informação', url: 'http://www.stutteringhomepage.com/' },
+{ t: 'Livros gratuitos sobre gagueira', d: 'Site de informação', url: 'https://www.freestutteringbooks.com/' },
+{ t: 'Journal of Fluency Disorders', d: 'Pesquisa', url: 'https://www.sciencedirect.com/journal/journal-of-fluency-disorders' },
+{ t: 'Arthur M. Blank Center for Stuttering Education and Research', d: 'Pesquisa', url: 'https://blankcenterforstuttering.org/research/published-research-articles/' },
+{ t: 'Stuttering Foundation: pesquisa básica', d: 'Pesquisa', url: 'https://www.stutteringhelp.org/basic-research' }
+]
+};
+}
+}
+</script>
+</body>
+</html>

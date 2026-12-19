@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Stuttering Society — Qu'est-ce que le bégaiement ?</title>
+<script src="./runtime/react.js"></script>
+<script src="./runtime/react-dom.js"></script>
+<script src="./runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#BF4B0D}a:hover{color:#8F380A}
+.ss-link:hover{text-decoration:underline}
+.ss-btn{transition:transform .2s ease}
+.ss-btn:hover{transform:translateY(-1px)}
+.ss-card{transition:transform .2s ease}
+.ss-card:hover{transform:translateY(-3px)}
+@media (max-width: 720px){.ss-nav-links{display:none !important}}
+</style>
+</helmet>
+<div style="font-family: 'Barlow', 'DIN Next', 'Helvetica Neue', sans-serif; color: #1D1D1F; background: #FFFFFF; width: 100%; -webkit-font-smoothing: antialiased">
+
+<header style="border-bottom: 1px solid #E8E8ED; background: #FFFFFF">
+<nav aria-label="Principal" style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<a href="index-fr.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #1D1D1F">
+<img src="./assets/14c2399e06f89e138400d6b563feaf4e.png" alt="" style="width: 38px; height: auto; display: block">
+<span style="font-weight: 600; font-size: 17px; letter-spacing: -.01em">Stuttering Society</span>
+</a>
+<div class="ss-nav-links" style="display: flex; align-items: center; gap: 22px; font-size: 15px">
+<a href="about-fr.html" style="color: #4A4A4F; text-decoration: none">À propos</a>
+<a href="what-we-do-fr.html" style="color: #4A4A4F; text-decoration: none">Ce que nous faisons</a>
+<a href="events-fr.html" style="color: #4A4A4F; text-decoration: none">Événements</a>
+<a href="stories-fr.html" style="color: #4A4A4F; text-decoration: none">Histoires</a>
+<a href="learn-fr.html" aria-current="page" style="color: #1D1D1F; text-decoration: none; font-weight: 600">Apprendre</a>
+<a href="find-help-fr.html" style="color: #4A4A4F; text-decoration: none">Trouver de l'aide</a>
+<a href="organisations-fr.html" style="color: #4A4A4F; text-decoration: none">Pour les organisations</a>
+<a href="get-involved-fr.html" style="color: #4A4A4F; text-decoration: none">S’impliquer</a>
+</div>
+<div style="display: flex; align-items: center; gap: 18px; font-size: 14px">
+<a class="ss-btn" href="get-involved-fr.html" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; box-sizing: border-box; padding: 0 18px; border-radius: 999px; border: 1.5px solid #EC6419; color: #1D1D1F; text-decoration: none; font-weight: 600; font-size: 15px">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="#EC6419" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"></path></svg>
+Soutenir</a>
+<div role="group" aria-label="Langue" style="display: flex; gap: 10px">
+<a href="what-is-stuttering.html" style="color: #6E6E73; text-decoration: none">EN</a>
+<a href="#" aria-current="true" style="color: #1D1D1F; text-decoration: none; font-weight: 600">FR</a>
+<a href="what-is-stuttering-pt.html" style="color: #6E6E73; text-decoration: none">PT</a>
+</div>
+</div>
+</nav>
+</header>
+
+<article aria-labelledby="g-h">
+<header style="padding: 96px 24px 56px">
+<div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px">
+<nav aria-label="Fil d&#x27;Ariane" style="font-size: 15px; color: #6E6E73"><a href="learn-fr.html" style="color: #BF4B0D; text-decoration: none; font-weight: 600">Apprendre</a> <span aria-hidden="true">›</span> L'essentiel</nav>
+<h1 id="g-h" style="margin: 0; font-size: clamp(42px, 6vw, 76px); line-height: 1.02; font-weight: 700; letter-spacing: -.035em">Qu'est-ce que <span style="color: #EC6419">le bégaiement ?</span></h1>
+<p style="margin: 0; font-size: clamp(19px, 2vw, 23px); line-height: 1.5; color: #4A4A4F">Le bégaiement est un trouble involontaire qui provoque des interruptions dans la parole. Il peut se manifester par des répétitions (pa-pa-papa/je-je-je veux), des prolongations de sons (mmmusique) et des hésitations ou pauses anormales avant un mot, appelées blocages (——sacs/j'——j'aime les sacs).</p>
+</div>
+</header>
+
+<section aria-label="Types de dysfluence" style="padding: 0 24px 64px">
+<div style="max-width: 800px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px">
+<sc-for list="{{types}}" as="t" hint-placeholder-count="3">
+<div style="background: #17120E; color: #FFFFFF; border-radius: 22px; padding: 26px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 14px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #DCAA25">{{t.name}}</span>
+<span style="font-size: 24px; line-height: 1.2; font-weight: 700; letter-spacing: -.01em; color: #EC6419">{{t.ex}}</span>
+<span style="font-size: 16px; line-height: 1.5; color: rgba(255,255,255,.82)">{{t.d}}</span>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section aria-labelledby="s1-h" style="padding: 0 24px 56px">
+<div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
+<h2 id="s1-h" style="margin: 0; font-size: clamp(28px, 3.2vw, 38px); line-height: 1.12; font-weight: 700; letter-spacing: -.02em">Les blocages silencieux</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Un blocage silencieux est probablement moins facile à repérer pour l'interlocuteur qu'une répétition, car les personnes concernées peuvent plus facilement mettre en place des stratégies pour masquer leur dysfluence. Elles peuvent par exemple remplir les silences avec d'autres mots pour gagner du temps jusqu'à pouvoir dire le mot souhaité, ou simplement le remplacer par un autre de sens proche. Souvent, elles utilisent des sons comme « hmmm » ou « euh » entre les mots pour combler le vide.</p>
+</div>
+</section>
+
+<section aria-labelledby="s2-h" style="padding: 0 24px 56px">
+<div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
+<h2 id="s2-h" style="margin: 0; font-size: clamp(28px, 3.2vw, 38px); line-height: 1.12; font-weight: 700; letter-spacing: -.02em">Hors du contrôle de la personne</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Le bégaiement échappe au contrôle de la personne, et sa fréquence peut varier d'un mot à l'autre, avec des périodes de fluidité aléatoires. La même personne peut parler avec une parfaite fluidité à un moment et bégayer à un autre, selon la situation ou l'environnement.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Outre l'interruption de la parole, un bégaiement sévère peut s'accompagner de symptômes physiques : clignements des yeux, regard détourné, jambes qui tremblent, grimaces et tension des muscles du visage lorsque la personne peine à sortir un mot.</p>
+</div>
+</section>
+
+<section aria-labelledby="s3-h" style="padding: 0 24px 56px">
+<div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
+<h2 id="s3-h" style="margin: 0; font-size: clamp(28px, 3.2vw, 38px); line-height: 1.12; font-weight: 700; letter-spacing: -.02em">Ce que le bégaiement n'est pas</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Il est important de souligner que la dysfluence n'est ni une maladie ni un handicap mental. Elle ne reflète pas non plus les capacités intellectuelles d'une personne. En fait, de nombreux professionnels qui bégaient mènent des carrières remarquables.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Parmi les personnes célèbres qui ont bégayé dans leur petite enfance ou qui bégaient encore à l'âge adulte figurent Winston Churchill et l'ancien président américain Joe Biden, les acteurs Emily Blunt, Nicole Kidman, Bruce Willis et Samuel L. Jackson, le chanteur Ed Sheeran, le naturaliste Charles Darwin, le dessinateur Jim Davis, le journaliste Byron Pitts et le sportif Tiger Woods. Le plus célèbre de tous fut peut-être le roi George VI du Royaume-Uni. Le film oscarisé <em>Le Discours d'un roi</em> raconte l'histoire de sa lutte contre le bégaiement.</p>
+</div>
+</section>
+
+<section aria-labelledby="s4-h" style="padding: 0 24px 56px">
+<div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
+<h2 id="s4-h" style="margin: 0; font-size: clamp(28px, 3.2vw, 38px); line-height: 1.12; font-weight: 700; letter-spacing: -.02em">Qui est concerné</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Le bégaiement touche plus de 80 millions de personnes dans le monde, de toutes classes sociales, cultures et origines ethniques. Il touche environ quatre fois plus d'hommes que de femmes, un écart que l'on ne s'explique pas entièrement. Les femmes ont aussi plus de chances que les hommes de surmonter spontanément le bégaiement.</p>
+</div>
+</section>
+
+<section aria-labelledby="s5-h" style="padding: 0 24px 56px">
+<div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
+<h2 id="s5-h" style="margin: 0; font-size: clamp(28px, 3.2vw, 38px); line-height: 1.12; font-weight: 700; letter-spacing: -.02em">Causes et soutien</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Personne ne connaît avec certitude les causes exactes de ce trouble complexe. Les chercheurs pensent toutefois que le bégaiement est une condition neurologique avec une prédisposition génétique, puisqu'il touche souvent plusieurs membres d'une même famille.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Comme on en sait si peu sur ses causes, il n'existe ni remède spécifique ni médicament pour traiter le bégaiement. Une famille bienveillante et la thérapie orthophonique restent les principales formes de soutien pour les enfants et les adultes qui bégaient.</p>
+</div>
+</section>
+
+<section aria-labelledby="s6-h" style="padding: 0 24px 56px">
+<div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
+<h2 id="s6-h" style="margin: 0; font-size: clamp(28px, 3.2vw, 38px); line-height: 1.12; font-weight: 700; letter-spacing: -.02em">Mal comprise</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Malgré le grand nombre de personnes touchées par les troubles de la parole, le sujet reçoit peu d'attention et reste mal compris de la société dans son ensemble. Résultat : les personnes qui bégaient sont souvent confrontées au harcèlement, à la stigmatisation et à la discrimination en classe, au travail, et même à la maison.</p>
+</div>
+</section>
+
+<section aria-labelledby="why-h" style="padding: 0 24px 72px">
+<div style="max-width: 800px; margin: 0 auto; background: #17120E; color: #FFFFFF; border-radius: 28px; padding: clamp(32px, 5vw, 48px); box-sizing: border-box; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #DCAA25">Pourquoi c'est important</p>
+<h2 id="why-h" style="margin: 0; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.1; font-weight: 700; letter-spacing: -.02em">Pourquoi le bégaiement <span style="color: #EC6419">est important.</span></h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.65; color: rgba(255,255,255,.88)">L'idée selon laquelle les personnes qui bégaient sont nerveuses, anxieuses, timides ou introverties est tout simplement fausse. Tout comme le bégaiement touche des personnes de tous milieux sociaux, ethniques et économiques, il touche aussi des personnes aux personnalités très différentes. Cependant, les personnes qui bégaient peuvent éviter les interactions sociales ou les situations de prise de parole, et donc sembler timides ou réservées.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.65; color: rgba(255,255,255,.88)">L'incapacité à communiquer efficacement peut avoir un impact important sur le bien-être mental et émotionnel et sur l'estime de soi. Les personnes qui bégaient peuvent ressentir une profonde frustration, de la honte et de la gêne de ne pas pouvoir être elles-mêmes. Cela peut conduire à la peur de parler dans de nombreuses situations du quotidien, et entraîner anxiété sociale et isolement. L'impact du bégaiement sur la qualité de vie peut être bien plus important qu'il n'y paraît de l'extérieur.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.65; color: rgba(255,255,255,.88)">La plupart des personnes révèlent rarement leur dysfluence aux autres. Elles développent plutôt des stratégies et des astuces pour masquer leur bégaiement, afin d'éviter le harcèlement et les préjugés.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.65; color: rgba(255,255,255,.88)">Changer le regard et les attitudes de la société envers le bégaiement est important. Cela passe par l'information du public sur les troubles de la communication et le remplacement des stéréotypes et des idées fausses par des faits.</p>
+</div>
+</section>
+
+<section aria-labelledby="clu-h" style="padding: 0 24px 72px">
+<div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
+<h2 id="clu-h" style="margin: 0; font-size: clamp(28px, 3.2vw, 38px); line-height: 1.12; font-weight: 700; letter-spacing: -.02em">Bredouillement et bégaiement</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Certaines personnes confondent le bredouillement avec le bégaiement. Expliquons donc plus clairement la différence entre les deux.</p>
+<h3 style="margin: 12px 0 0; font-size: clamp(22px, 2.6vw, 28px); line-height: 1.2; font-weight: 700; letter-spacing: -.015em">Qu'est-ce que le bredouillement ?</h3>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Le bredouillement est complexe et sans doute l'un des troubles de la parole les plus négligés. Il affecte la capacité à parler de façon claire et concise. Les personnes qui bredouillent peuvent avoir des difficultés sur plusieurs aspects de la parole, notamment le débit, l'articulation et la formulation du langage, ce qui rend difficile pour l'interlocuteur de tout comprendre. Elles peuvent présenter des symptômes de TDAH, des difficultés d'apprentissage ou un trouble du langage et de l'articulation, ce qui n'est pas le cas des personnes qui bégaient.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Outre les troubles de l'attention, les personnes qui bredouillent font des ruptures excessives dans le flux normal de la parole, avec un débit anormalement rapide ou irrégulier. Comme le bégaiement et le bredouillement sont des troubles de la fluence très proches, le public comme les professionnels tendent à les confondre et à diagnostiquer à tort un bredouillement comme un bégaiement. Une personne qui bredouille peut aussi bégayer, mais ce n'est pas toujours le cas.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Le bredouillement se caractérise par une planification désorganisée de la parole, alors que les personnes qui bégaient savent en général exactement ce qu'elles veulent dire mais sont temporairement incapables de le faire. Autre différence essentielle : les personnes qui bégaient présentent habituellement des répétitions, des prolongations ou des blocages, alors que celles qui bredouillent ont tendance à produire des interjections servant de mots de remplissage comme « euh » ou « hum », des répétitions de phrases et des reformulations. De plus, la plupart des personnes qui bredouillent ne présentent pas de comportements secondaires, comme des efforts physiques en parlant.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Pour repérer un bredouillement, écoutez la parole non bégayée de la personne et recherchez des symptômes tels qu'un débit rapide, l'omission de syllabes ou de mots, des mots laissés inachevés (par exemple « oubl » au lieu de « oublier »), des répétitions de mots et de phrases et des pauses inhabituelles.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Les symptômes du bredouillement apparaissent généralement à l'âge préscolaire et peuvent persister à l'âge adulte.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Le traitement nécessite une thérapie très individualisée. Bien qu'un traitement à l'âge adulte ne garantisse pas une guérison complète, les personnes qui bredouillent devraient consulter un(e) orthophoniste le plus tôt possible pour travailler leur fluidité de communication.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Contrairement au bégaiement, une personne qui bredouille ne se rend souvent pas compte qu'elle a un trouble de la parole tant que quelqu'un ne le lui fait pas remarquer. Le traitement peut donc être retardé par manque de conscience de soi.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Comme pour le bégaiement, les causes du bredouillement restent inconnues.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #3A3A3F">Ci-dessous, retrouvez notre entretien avec l'auteur Rutger Wilhelm sur la façon dont il a découvert qu'il bredouille et sur son parcours avec le bredouillement :</p>
+<a class="ss-card" href="https://www.youtube.com/watch?v=oLO1rH8Qx9U" target="_blank" rel="noopener" aria-label="Regarder l&#x27;entretien avec Rutger Wilhelm sur YouTube" style="position: relative; display: block; aspect-ratio: 16 / 9; border-radius: 24px; overflow: hidden; background: #17120E; text-decoration: none">
+<img src="./assets/ffa9724413c1ee975c20038e2462d18a.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.55) 100%)"></span>
+<span aria-hidden="true" style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 84px; height: 84px; border-radius: 50%; background: #EC6419; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 24px rgba(0,0,0,.35)"><svg width="34" height="34" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"></path></svg></span>
+<span style="position: absolute; left: 24px; bottom: 20px; font-size: 17px; font-weight: 700; color: #FFFFFF">Regarder sur YouTube ↗</span>
+</a>
+</div>
+</section>
+
+<section aria-label="Pour aller plus loin" style="padding: 0 24px 120px">
+<div style="max-width: 800px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 14px">
+<a class="ss-btn" href="learn-fr.html" style="background: #EC6419; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 17px; padding: 12px 24px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Retour à Apprendre</a>
+<a class="ss-btn" href="find-help-fr.html" style="border: 1.5px solid #EC6419; color: #1D1D1F; text-decoration: none; font-weight: 600; font-size: 17px; padding: 12px 24px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Trouver de l'aide</a>
+</div>
+</section>
+
+</article>
+
+<footer style="background: #F5F5F7; padding: 64px 24px 40px; font-size: 14px; color: #4A4A4F">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 600; color: #1D1D1F">À propos</p>
+<a href="about-fr.html" style="color: #4A4A4F; text-decoration: none">Notre histoire</a>
+<a href="about-fr.html" style="color: #4A4A4F; text-decoration: none">Équipe</a>
+<a href="what-we-do-fr.html" style="color: #4A4A4F; text-decoration: none">Ce que nous faisons</a>
+<a href="about-fr.html" style="color: #4A4A4F; text-decoration: none">Notre contribution à l'ODD 10</a>
+<a href="about-fr.html" style="color: #4A4A4F; text-decoration: none">Partenaires</a>
+<a href="news-fr.html" style="color: #4A4A4F; text-decoration: none">Actualités</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 600; color: #1D1D1F">Participer</p>
+<a href="get-involved-fr.html" style="color: #4A4A4F; text-decoration: none">Devenir membre</a>
+<a href="get-involved-fr.html" style="color: #4A4A4F; text-decoration: none">Devenir bénévole</a>
+<a href="get-involved-fr.html" style="color: #4A4A4F; text-decoration: none">Faire un don</a>
+<a href="events-fr.html" style="color: #4A4A4F; text-decoration: none">Événements</a>
+<a href="stories-fr.html" style="color: #4A4A4F; text-decoration: none">Partagez votre histoire</a>
+<a href="organisations-fr.html" style="color: #4A4A4F; text-decoration: none">Conférences et formations</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 600; color: #1D1D1F">Suivez-nous</p>
+<a href="https://www.instagram.com/StutteringSociety" style="color: #4A4A4F; text-decoration: none">Instagram</a>
+<a href="https://www.facebook.com/StutteringSociety" style="color: #4A4A4F; text-decoration: none">Facebook</a>
+<a href="https://www.youtube.com/channel/UCS9cY3d4j2V-m_ojHiKgVaQ" style="color: #4A4A4F; text-decoration: none">YouTube</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-weight: 600; color: #1D1D1F">Contact</p>
+<a href="mailto:info@stutteringsociety.com" style="color: #4A4A4F; text-decoration: none">info@stutteringsociety.com</a>
+<address style="font-style: normal; line-height: 1.6; color: #4A4A4F">Stuttering Society ASBL<br>Chaussée d'Alsemberg 897<br>1180 Uccle, Belgique</address>
+</div>
+</div>
+<div style="border-top: 1px solid #D2D2D7; padding-top: 24px; display: flex; flex-wrap: wrap; gap: 12px 28px; justify-content: space-between; font-size: 13px; color: #6E6E73">
+<p style="margin: 0; line-height: 1.6">© 2026 Stuttering Society ASBL · Chaussée d'Alsemberg 897, 1180 Uccle, Belgique · N° RPM : 1026.679.177 · E-mail : <a href="mailto:info@stutteringsociety.com" style="color: #6E6E73">info@stutteringsociety.com</a></p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 20px">
+<a href="privacy-fr.html" style="color: #4A4A4F; text-decoration: underline">Politique de confidentialité</a>
+<a href="terms-fr.html" style="color: #4A4A4F; text-decoration: underline">Conditions d'utilisation</a>
+<a href="cookies-fr.html" style="color: #4A4A4F; text-decoration: underline">Politique de cookies</a>
+<a href="accessibility-fr.html" style="color: #4A4A4F; text-decoration: underline">Accessibilité</a>
+</div>
+</div>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5500}}'>
+class Component extends DCLogic {
+renderVals() {
+return {
+types: [
+{ name: 'Répétitions', ex: 'pa-pa-papa · je-je-je veux', d: 'Un son, une syllabe ou un mot est répété.' },
+{ name: 'Prolongations', ex: 'mmmusic', d: 'Un son est prolongé plus longtemps que la normale.' },
+{ name: 'Blocages', ex: '——sacs · j\'——j\'aime les sacs', d: 'Des pauses ou hésitations anormales avant un mot.' }
+]
+};
+}
+}
+</script>
+</body>
+</html>
